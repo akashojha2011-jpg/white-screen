@@ -1,3 +1,4 @@
+import { GUIDES_AR } from './guides_ar';
 import { GUIDES_RU } from './guides_ru';
 import { GUIDES_JA } from './guides_ja';
 import { GUIDES_KO } from './guides_ko';
@@ -5573,6 +5574,7 @@ export function getGuideById(id: string): GuideDefinition | undefined {
       ja: GUIDES_JA[id] || (item.content as any).ja,
       ko: GUIDES_KO[id] || (item.content as any).ko,
       ru: GUIDES_RU[id] || (item.content as any).ru,
+      ar: GUIDES_AR[id] || (item.content as any).ar,
     } as any,
   };
 }

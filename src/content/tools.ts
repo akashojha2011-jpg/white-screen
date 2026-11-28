@@ -1,3 +1,4 @@
+import { TOOLS_AR } from './tools_ar';
 import { TOOLS_RU } from './tools_ru';
 import { TOOLS_JA } from './tools_ja';
 import { TOOLS_KO } from './tools_ko';
@@ -2727,6 +2728,7 @@ export function getToolById(id: string): ToolDefinition | undefined {
       ja: TOOLS_JA[id]?.name || item.names.en,
       ko: TOOLS_KO[id]?.name || item.names.en,
       ru: TOOLS_RU[id]?.name || item.names.en,
+      ar: TOOLS_AR[id]?.name || item.names.en,
     },
     content: {
       ...item.content,
@@ -2737,6 +2739,7 @@ export function getToolById(id: string): ToolDefinition | undefined {
       ja: (TOOLS_JA[id] as any) || (item.content as any).ja,
       ko: (TOOLS_KO[id] as any) || (item.content as any).ko,
       ru: (TOOLS_RU[id] as any) || (item.content as any).ru,
+      ar: (TOOLS_AR[id] as any) || (item.content as any).ar,
     } as any,
   };
 }

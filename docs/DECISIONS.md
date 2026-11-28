@@ -30,7 +30,7 @@ This document outlines all architectural, SEO, infrastructure, and technical dec
 ## 3. Multilingual Strategy & Localized Slugs
 
 - **Active Published Languages**:
-  The site now publishes 12 fully localized languages (totaling 1,129 pre-rendered static HTML pages):
+  The site now publishes 14 fully localized languages (totaling 1,317 pre-rendered static HTML pages):
   1. **en**: English (Root `/`)
   2. **es**: Español (`/es/`)
   3. **fr**: Français (`/fr/`)
@@ -43,6 +43,8 @@ This document outlines all architectural, SEO, infrastructure, and technical dec
   10. **tr**: Türkçe (`/tr/`)
   11. **ja**: 日本語 (`/ja/`)
   12. **ko**: 한국어 (`/ko/`)
+  13. **ru**: Русский (`/ru/`)
+  14. **ar**: العربية (`/ar/` — Full RTL layout)
 - **Localized Slugs**:
   Non-English pages do not use generic English slugs. Instead, `/src/i18n/slugs.ts` maps semantic slugs based on local search volume:
   - English: `/white-screen/`
@@ -57,6 +59,8 @@ This document outlines all architectural, SEO, infrastructure, and technical dec
   - Turkish: `/tr/beyaz-ekran/`
   - Japanese: `/ja/shiroi-gamen/`
   - Korean: `/ko/hayan-hwamyeon/`
+  - Russian: `/ru/belyj-ekran/`
+  - Arabic: `/ar/shasha-bayda/`
 - **Zero English Fallback**:
   The i18n dictionary system requires every translation key to be present in each published language. The build-time SEO audit script fails if any non-English page contains untranslated placeholder text or fallback English strings.
 - **Reciprocal Hreflang Tags**:
@@ -141,6 +145,7 @@ This document outlines all architectural, SEO, infrastructure, and technical dec
   - `/sitemap-ja.xml`
   - `/sitemap-ko.xml`
   - `/sitemap-ru.xml`
+  - `/sitemap-ar.xml`
 - **Accurate Lastmod**: Dates extracted from content release records, not build timestamps, preserving crawl budget.
 - **Robots.txt**: Clean allow-all policy with explicit `Sitemap: https://www.thewhitescreen.org/sitemap-index.xml` declaration.
 - **Redirects**: Comprehensive 301 redirection rules for legacy paths and trailing-slash normalization via `_redirects` and `vercel.json`.
@@ -153,4 +158,14 @@ This document outlines all architectural, SEO, infrastructure, and technical dec
 - **Complete Localization**: 100% native Russian UI dictionaries, 26 color deep dives with `deepDiveHeadings`, 16 themes, 10 wallpapers, 6 legal documents, 15 specialized tools, and 20 comprehensive technical guides.
 - **XML Sitemaps**: Dedicated `/sitemap-ru.xml/` added to `/sitemap-index.xml`.
 - **Hreflang Completeness**: Reciprocal 13-language alternate tags with `x-default` across all pages with zero build-time errors.
+
+---
+
+## 10. Multilingual Expansion: Arabic (`ar` - العربية) Rollout & RTL Support
+- **Locale Addition**: Arabic (`ar`) integrated across all 94 content entities, expanding the platform to **14 active languages** and **1,317 pre-rendered static pages**.
+- **Full RTL (Right-to-Left) Architecture**: Automatic `dir="rtl"` propagation on `<html>` for all `/ar/` routes via `src/layouts/Layout.astro` driven by `PUBLISHED_LANGUAGES[lang].dir`.
+- **Localized Slugs**: Transliterated search-intent ASCII slugs (e.g. `/ar/shasha-bayda/`, `/ar/fahs-al-biksilat-al-mayyita/`, `/ar/tanzeef-al-shasha/`).
+- **Complete Localization**: 100% native Arabic UI dictionaries, 26 color deep dives with `deepDiveHeadings`, 16 themes, 10 wallpapers, 6 legal documents, 15 specialized tools, and 20 comprehensive technical guides.
+- **XML Sitemaps**: Dedicated `/sitemap-ar.xml/` added to `/sitemap-index.xml`.
+- **Hreflang Completeness**: Full reciprocal 14-language alternate tags with `x-default` across all 1,317 pages with zero build-time errors.
 

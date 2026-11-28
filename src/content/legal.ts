@@ -1,3 +1,4 @@
+import { LEGAL_AR } from './legal_ar';
 import { LEGAL_RU } from './legal_ru';
 import { LEGAL_JA } from './legal_ja';
 import { LEGAL_KO } from './legal_ko';
@@ -994,6 +995,7 @@ export function getLegalById(id: string): LegalDefinition | undefined {
       ja: LEGAL_JA[id] || (item.content as any).ja,
       ko: LEGAL_KO[id] || (item.content as any).ko,
       ru: LEGAL_RU[id] || (item.content as any).ru,
+      ar: LEGAL_AR[id] || (item.content as any).ar,
     } as any,
   };
 }

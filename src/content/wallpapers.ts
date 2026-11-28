@@ -143,6 +143,39 @@ export const WALLPAPER_META_RU: Record<string, { ruName: string }> = {
   }
 };
 
+export const WALLPAPER_META_AR: Record<string, { arName: string }> = {
+  "white-wallpaper": {
+    "arName": "خلفية بيضاء HD"
+  },
+  "white-wallpaper-4k": {
+    "arName": "خلفية بيضاء 4K Ultra HD"
+  },
+  "white-wallpaper-8k": {
+    "arName": "خلفية بيضاء 8K Ultra HD"
+  },
+  "white-background-for-iphone": {
+    "arName": "خلفية بيضاء لـ iPhone"
+  },
+  "white-wallpaper-for-desktop": {
+    "arName": "خلفية بيضاء لسطح المكتب"
+  },
+  "black-wallpaper": {
+    "arName": "خلفية سوداء HD"
+  },
+  "black-wallpaper-4k": {
+    "arName": "خلفية سوداء 4K Ultra HD"
+  },
+  "blue-wallpaper": {
+    "arName": "خلفية زرقاء 4K"
+  },
+  "green-wallpaper": {
+    "arName": "خلفية خضراء 4K"
+  },
+  "red-wallpaper": {
+    "arName": "خلفية حمراء 4K"
+  }
+};
+
 function buildWallpaper(
   id: string,
   colorHex: string,
@@ -167,6 +200,8 @@ function buildWallpaper(
   const koName = names.ko || metaJaKo.koName;
   const metaRu = WALLPAPER_META_RU[id] || { ruName: names.en };
   const ruName = names.ru || metaRu.ruName;
+  const metaAr = WALLPAPER_META_AR[id] || { arName: names.en };
+  const arName = names.ar || metaAr.arName;
 
   return {
     id,
@@ -180,6 +215,7 @@ function buildWallpaper(
       ja: jaName,
       ko: koName,
       ru: ruName,
+      ar: arName,
     },
     content: {
       en: {
@@ -440,6 +476,26 @@ function buildWallpaper(
           { q: "Можно ли использовать обои в коммерческих целях?", a: "Да. Все сгенерированные однотонные обои являются общественным достоянием (CC0) и разрешены для любых личных и коммерческих проектов." },
           { q: "Какой формат лучше всего подходит для монитора ПК?", a: "Рекомендуем PNG — он гарантирует абсолютно ровную заливку цветом без артефактов." },
           { q: "Подходит ли изображение для iPhone и Android?", a: "Да. Выберите в списке разрешение «Для смартфонов (1080 × 1920)» для идеального соответствия экрану блокировки." },
+        ],
+      },
+      ar: {
+        title: `${arName} – تحميل خلفيات نقية فائقة الدقة وغير مضغوطة مجاناً`,
+        metaDescription: `تحميل ${arName} نقية بصيغ PNG وJPG وWEBP. خلفيات فائقة الدقة بدون ضغط لشاشات الكمبيوتر وهواتف iPhone وiPad وشاشات 4K/8K.`,
+        h1: `${arName} (تحميل خلفية نقية بدون فقدان للجودة)`,
+        intro: `قم بإنشاء وتحميل ${arName} نقية بالكامل مباشرة من متصفحك. تتم معالجة الصورة محلياً عبر تقنية HTML5 Canvas بأعلى جودة sRGB نقية بدون علامات مائية أو تشويش ضغط.`,
+        featuresTitle: "المواصفات التقنية وخيارات التصدير",
+        features: [
+          { title: "3 صيغ ملفات للاختيار", desc: "أعلى جودة بصيغة PNG غير مضغوطة، أو صيغة WEBP الحديثة الخفيفة، أو JPEG القياسية." },
+          { title: `دقة مثالية متوافقة مع ${resLabel}`, desc: "تُولّد الصورة وفقاً للبكسلات الحقيقية لشاشتك لتضمن وضوحاً كاملاً دون أي ضبابية." },
+          { title: "مجاني 100% وبدون تسجيل", desc: "لا توجد رسوم أو اشتراكات أو برامج للتثبيت — احفظ صورتك بنقرة واحدة." },
+          { title: "متوافق مع أجهزة الكمبيوتر والهواتف", desc: "شاشات عريضة 16:9، شاشات هواتف طولية 9:16، ومقاسات مربعة للأيقونات." },
+        ],
+        faqs: [
+          { q: `كيف يمكنني تحميل هذه الـ ${arName}؟`, a: "في لوحة التحميل بالأسفل، حدد الصيغة والدقة المناسبة لشاشتك، ثم اضغط على زر «تحميل الخلفية»." },
+          { q: "هل الصورة غير مضغوطة بالفعل؟", a: "نعم. عند اختيار صيغة PNG، يتم تصدير الصورة بكسل تلو الآخر من ذاكرة Canvas دون أي ضغط، مما يوفر جودة 100% دون فقدان." },
+          { q: "هل يمكن استخدام الصورة لأغراض تجارية؟", a: "نعم. جميع الخلفيات الملونة المنتجة تتبع الملكية العامة (CC0) ومتاحة للاستخدام الشخصي والتجاري بالكامل." },
+          { q: "ما هي الصيغة الأنسب لشاشات الكمبيوتر المكتبية؟", a: "نوصي بصيغة PNG لأنها تضمن لوناً نقياً موحداً وخالياً من أي تشويش لوني." },
+          { q: "هل تعمل بشكل ممتاز على هواتف iPhone وAndroid؟", a: "نعم. اختر دقة «للهواتف الذكية (1080 × 1920)» لتحصل على مقاس مثالي لشاشة القفل والشاشة الرئيسية." },
         ],
       },
     },

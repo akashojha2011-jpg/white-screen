@@ -25,6 +25,7 @@ export const SLUG_REGISTRY: PageSlugMapping[] = [
       ja: '',
       ko: '',
       ru: '',
+      ar: '',
     },
   },
 
@@ -46,6 +47,7 @@ export const SLUG_REGISTRY: PageSlugMapping[] = [
       ja: 'shiroi-gamen',
       ko: 'hayan-hwamyeon',
       ru: 'belyj-ekran',
+      ar: 'shasha-bayda',
     },
   },
   {
@@ -65,6 +67,7 @@ export const SLUG_REGISTRY: PageSlugMapping[] = [
       ja: 'kuroi-gamen',
       ko: 'geom-eun-hwamyeon',
       ru: 'chernyj-ekran',
+      ar: 'shasha-sawda',
     },
   },
   {
@@ -84,6 +87,7 @@ export const SLUG_REGISTRY: PageSlugMapping[] = [
       ja: 'aoi-gamen',
       ko: 'paran-hwamyeon',
       ru: 'sinij-ekran',
+      ar: 'shasha-zarqa',
     },
   },
   {
@@ -103,6 +107,7 @@ export const SLUG_REGISTRY: PageSlugMapping[] = [
       ja: 'midori-no-gamen',
       ko: 'chorok-hwamyeon',
       ru: 'zelenyj-ekran',
+      ar: 'shasha-khadra',
     },
   },
   {
@@ -122,6 +127,7 @@ export const SLUG_REGISTRY: PageSlugMapping[] = [
       ja: 'akai-gamen',
       ko: 'ppalgan-hwamyeon',
       ru: 'krasnyj-ekran',
+      ar: 'shasha-hamra',
     },
   },
   {
@@ -141,6 +147,7 @@ export const SLUG_REGISTRY: PageSlugMapping[] = [
       ja: 'kiiroi-gamen',
       ko: 'noran-hwamyeon',
       ru: 'zheltyj-ekran',
+      ar: 'shasha-safra',
     },
   },
   {
@@ -160,6 +167,7 @@ export const SLUG_REGISTRY: PageSlugMapping[] = [
       ja: 'orenji-gamen',
       ko: 'juhwang-hwamyeon',
       ru: 'oranzhevyj-ekran',
+      ar: 'shasha-burtuqaliyya',
     },
   },
   {
@@ -179,6 +187,7 @@ export const SLUG_REGISTRY: PageSlugMapping[] = [
       ja: 'pinku-gamen',
       ko: 'pingkeu-hwamyeon',
       ru: 'rozovyj-ekran',
+      ar: 'shasha-wardiyya',
     },
   },
   {
@@ -198,6 +207,7 @@ export const SLUG_REGISTRY: PageSlugMapping[] = [
       ja: 'murasaki-gamen',
       ko: 'bora-hwamyeon',
       ru: 'fioletovyj-ekran',
+      ar: 'shasha-banafsajiyya',
     },
   },
   {
@@ -217,6 +227,7 @@ export const SLUG_REGISTRY: PageSlugMapping[] = [
       ja: 'gorudo-gamen',
       ko: 'goldeu-hwamyeon',
       ru: 'zolotoj-ekran',
+      ar: 'shasha-dhahabiyya',
     },
   },
   {
@@ -236,6 +247,7 @@ export const SLUG_REGISTRY: PageSlugMapping[] = [
       ja: 'mizuiro-gamen',
       ko: 'haneul-hwamyeon',
       ru: 'goluboj-ekran',
+      ar: 'shasha-samawiyya',
     },
   },
   {
@@ -255,6 +267,7 @@ export const SLUG_REGISTRY: PageSlugMapping[] = [
       ja: 'chairo-gamen',
       ko: 'galsaek-hwamyeon',
       ru: 'korichnevyj-ekran',
+      ar: 'shasha-bunniyya',
     },
   },
   {
@@ -274,6 +287,7 @@ export const SLUG_REGISTRY: PageSlugMapping[] = [
       ja: 'gure-gamen',
       ko: 'hoesack-hwamyeon',
       ru: 'seryj-ekran',
+      ar: 'shasha-ramadiyya',
     },
   },
   {
@@ -293,6 +307,7 @@ export const SLUG_REGISTRY: PageSlugMapping[] = [
       ja: 'neon-gamen',
       ko: 'neon-hwamyeon',
       ru: 'neonovyj-ekran',
+      ar: 'shasha-niyun',
     },
   },
   {
@@ -312,6 +327,7 @@ export const SLUG_REGISTRY: PageSlugMapping[] = [
       ja: 'oribu-gamen',
       ko: 'ollibeu-hwamyeon',
       ru: 'olivkovyj-ekran',
+      ar: 'shasha-zaytouniyya',
     },
   },
   {
@@ -331,6 +347,7 @@ export const SLUG_REGISTRY: PageSlugMapping[] = [
       ja: 'koraru-gamen',
       ko: 'korall-hwamyeon',
       ru: 'korallovyj-ekran',
+      ar: 'shasha-marjaniyya',
     },
   },
   {
@@ -350,6 +367,7 @@ export const SLUG_REGISTRY: PageSlugMapping[] = [
       ja: 'neibi-gamen',
       ko: 'neibi-hwamyeon',
       ru: 'temno-sinij-ekran',
+      ar: 'shasha-zarqa-dakina',
     },
   },
   {
@@ -369,6 +387,7 @@ export const SLUG_REGISTRY: PageSlugMapping[] = [
       ja: 'minto-gamen',
       ko: 'minteu-hwamyeon',
       ru: 'myatnyj-ekran',
+      ar: 'shasha-naanaiyya',
     },
   },
   {
@@ -388,6 +407,7 @@ export const SLUG_REGISTRY: PageSlugMapping[] = [
       ja: 'akua-gamen',
       ko: 'akua-hwamyeon',
       ru: 'akvamarinovyj-ekran',
+      ar: 'shasha-maiyya',
     },
   },
   {
@@ -407,6 +427,7 @@ export const SLUG_REGISTRY: PageSlugMapping[] = [
       ja: 'tiru-gamen',
       ko: 'til-hwamyeon',
       ru: 'biryuzovyj-ekran',
+      ar: 'shasha-fayrouziyya',
     },
   },
   {
@@ -426,6 +447,7 @@ export const SLUG_REGISTRY: PageSlugMapping[] = [
       ja: 'kurimu-gamen',
       ko: 'keurim-hwamyeon',
       ru: 'kremovyj-ekran',
+      ar: 'shasha-qishtiyya',
     },
   },
   {
@@ -445,6 +467,7 @@ export const SLUG_REGISTRY: PageSlugMapping[] = [
       ja: 'beju-gamen',
       ko: 'beiji-hwamyeon',
       ru: 'bezhevyj-ekran',
+      ar: 'shasha-bij',
     },
   },
   {
@@ -464,6 +487,7 @@ export const SLUG_REGISTRY: PageSlugMapping[] = [
       ja: 'rabenda-gamen',
       ko: 'raebendeo-hwamyeon',
       ru: 'lavandovyj-ekran',
+      ar: 'shasha-khozama',
     },
   },
   {
@@ -483,6 +507,7 @@ export const SLUG_REGISTRY: PageSlugMapping[] = [
       ja: 'shian-gamen',
       ko: 'sian-hwamyeon',
       ru: 'cianovyj-ekran',
+      ar: 'shasha-samawiyya-nasiya',
     },
   },
   {
@@ -502,6 +527,7 @@ export const SLUG_REGISTRY: PageSlugMapping[] = [
       ja: 'marun-gamen',
       ko: 'marun-hwamyeon',
       ru: 'bordovyj-ekran',
+      ar: 'shasha-unnabiyya',
     },
   },
   {
@@ -521,6 +547,7 @@ export const SLUG_REGISTRY: PageSlugMapping[] = [
       ja: 'baioretto-gamen',
       ko: 'baiollet-hwamyeon',
       ru: 'purpurnyj-ekran',
+      ar: 'shasha-laylakiyya',
     },
   },
 
@@ -542,6 +569,7 @@ export const SLUG_REGISTRY: PageSlugMapping[] = [
       ja: 'dot-nuke-test',
       ko: 'bullyang-hwaso-teseuteu',
       ru: 'test-bityh-pikselej',
+      ar: 'fahs-al-biksilat-al-mayyita',
     },
   },
   {
@@ -561,6 +589,7 @@ export const SLUG_REGISTRY: PageSlugMapping[] = [
       ja: 'gamen-souji',
       ko: 'hwamyeon-cheongso',
       ru: 'ochistka-ekrana',
+      ar: 'tanzeef-al-shasha',
     },
   },
   {
@@ -580,6 +609,7 @@ export const SLUG_REGISTRY: PageSlugMapping[] = [
       ja: 'zoom-raito-gamen',
       ko: 'zoom-jogmyeong-hwamyeon',
       ru: 'podsvetka-dlya-zoom',
+      ar: 'idaat-zoom-al-halaqiyya',
     },
   },
   {
@@ -599,6 +629,7 @@ export const SLUG_REGISTRY: PageSlugMapping[] = [
       ja: 'webcam-shoumei',
       ko: 'webcam-jomyeong',
       ru: 'svet-dlya-veb-kamery',
+      ar: 'daw-kamirat-al-web',
     },
   },
   {
@@ -618,6 +649,7 @@ export const SLUG_REGISTRY: PageSlugMapping[] = [
       ja: 'gamen-chiratsuki-test',
       ko: 'hwamyeon-kkambag-im-teseuteu',
       ru: 'test-mersaniya-ekrana',
+      ar: 'fahs-wamiyad-al-shasha',
     },
   },
   {
@@ -637,6 +669,7 @@ export const SLUG_REGISTRY: PageSlugMapping[] = [
       ja: 'bakku-raito-more-test',
       ko: 'bissaem-teseuteu',
       ru: 'test-zasvetov-ekrana',
+      ar: 'fahs-tasarrub-al-idaa',
     },
   },
   {
@@ -656,6 +689,7 @@ export const SLUG_REGISTRY: PageSlugMapping[] = [
       ja: 'oled-yaki-tsuki-test',
       ko: 'oled-beonin-teseuteu',
       ru: 'test-vygoraniya-oled',
+      ar: 'fahs-ihtiraq-oled',
     },
   },
   {
@@ -675,6 +709,7 @@ export const SLUG_REGISTRY: PageSlugMapping[] = [
       ja: 'monita-kintousei-test',
       ko: 'moniteo-gyun-il-do-teseuteu',
       ru: 'test-ravnomernosti-monitora',
+      ar: 'fahs-tajānus-al-shasha',
     },
   },
   {
@@ -694,6 +729,7 @@ export const SLUG_REGISTRY: PageSlugMapping[] = [
       ja: 'toresu-dai-raito-bokkusu',
       ko: 'teuriseu-laiteubakseu',
       ru: 'ekran-dlya-pererisovki-lajtboks',
+      ar: 'sandouq-idaa-al-rasm',
     },
   },
   {
@@ -713,6 +749,7 @@ export const SLUG_REGISTRY: PageSlugMapping[] = [
       ja: 'shashin-haikei-gamen',
       ko: 'sajin-chwal-yeong-bae-gyeong-hwamyeon',
       ru: 'fon-dlya-predmetnoj-semki',
+      ar: 'khalfiyyat-tasweer-al-muntajat',
     },
   },
   {
@@ -732,6 +769,7 @@ export const SLUG_REGISTRY: PageSlugMapping[] = [
       ja: 'zen-gamen-kara-pikka',
       ko: 'jeonche-hwamyeon-saeksang-seontaekgi',
       ru: 'polnoekrannyj-vybor-cveta',
+      ar: 'adāt-ikhtiyar-al-lawn-bi-kamil-al-shasha',
     },
   },
   {
@@ -751,6 +789,7 @@ export const SLUG_REGISTRY: PageSlugMapping[] = [
       ja: 'zen-gamen-rgb-saikuru',
       ko: 'jeonche-hwamyeon-rgb-sunhwan',
       ru: 'rgb-cikl-pikselej-na-ves-ekran',
+      ar: 'dawrat-rgb-li-fahs-al-biksilat',
     },
   },
   {
@@ -770,6 +809,7 @@ export const SLUG_REGISTRY: PageSlugMapping[] = [
       ja: 'kuroi-gamen-10-jikan',
       ko: 'geom-eun-hwamyeon-10-sigan',
       ru: 'chernyj-ekran-10-chasov',
+      ar: 'shasha-sawda-10-saat',
     },
   },
   {
@@ -789,6 +829,7 @@ export const SLUG_REGISTRY: PageSlugMapping[] = [
       ja: 'shiroi-gamen-1-jikan',
       ko: 'hayan-hwamyeon-1-sigan',
       ru: 'belyj-ekran-1-chas',
+      ar: 'shasha-bayda-saa-wahida',
     },
   },
   {
@@ -808,6 +849,7 @@ export const SLUG_REGISTRY: PageSlugMapping[] = [
       ja: 'gamen-taima',
       ko: 'hwamyeon-taimeor',
       ru: 'tajmer-na-ves-ekran',
+      ar: 'muwaqqit-al-shasha-al-kamila',
     },
   },
 
@@ -829,6 +871,7 @@ export const SLUG_REGISTRY: PageSlugMapping[] = [
       ja: 'shiroi-kabegami',
       ko: 'hayan-bae-gyeong-hwamyeon',
       ru: 'belye-oboi',
+      ar: 'khalfiyyat-bayda',
     },
   },
   {
@@ -848,6 +891,7 @@ export const SLUG_REGISTRY: PageSlugMapping[] = [
       ja: 'shiroi-kabegami-4k',
       ko: 'hayan-bae-gyeong-hwamyeon-4k',
       ru: 'belye-oboi-4k',
+      ar: 'khalfiyyat-bayda-4k',
     },
   },
   {
@@ -867,6 +911,7 @@ export const SLUG_REGISTRY: PageSlugMapping[] = [
       ja: 'shiroi-kabegami-8k',
       ko: 'hayan-bae-gyeong-hwamyeon-8k',
       ru: 'belye-oboi-8k',
+      ar: 'khalfiyyat-bayda-8k',
     },
   },
   {
@@ -886,6 +931,7 @@ export const SLUG_REGISTRY: PageSlugMapping[] = [
       ja: 'iphone-you-shiro-haikei',
       ko: 'iphone-yong-hayan-bae-gyeong',
       ru: 'belyj-fon-dlya-iphone',
+      ar: 'khalfiyya-bayda-li-iphone',
     },
   },
   {
@@ -905,6 +951,7 @@ export const SLUG_REGISTRY: PageSlugMapping[] = [
       ja: 'desukutoppu-you-shiroi-kabegami',
       ko: 'deseuketeop-yong-hayan-bae-gyeong',
       ru: 'belye-oboi-dlya-pk',
+      ar: 'khalfiyya-bayda-li-al-maktab',
     },
   },
   {
@@ -924,6 +971,7 @@ export const SLUG_REGISTRY: PageSlugMapping[] = [
       ja: 'kuroi-kabegami',
       ko: 'geom-eun-bae-gyeong-hwamyeon',
       ru: 'chernye-oboi',
+      ar: 'khalfiyyat-sawda',
     },
   },
   {
@@ -943,6 +991,7 @@ export const SLUG_REGISTRY: PageSlugMapping[] = [
       ja: 'kuroi-kabegami-4k',
       ko: 'geom-eun-bae-gyeong-hwamyeon-4k',
       ru: 'chernye-oboi-4k',
+      ar: 'khalfiyyat-sawda-4k',
     },
   },
   {
@@ -962,6 +1011,7 @@ export const SLUG_REGISTRY: PageSlugMapping[] = [
       ja: 'aoi-kabegami',
       ko: 'paran-bae-gyeong-hwamyeon',
       ru: 'sinie-oboi',
+      ar: 'khalfiyyat-zarqa',
     },
   },
   {
@@ -981,6 +1031,7 @@ export const SLUG_REGISTRY: PageSlugMapping[] = [
       ja: 'midori-no-kabegami',
       ko: 'chorok-bae-gyeong-hwamyeon',
       ru: 'zelenye-oboi',
+      ar: 'khalfiyyat-khadra',
     },
   },
   {
@@ -1000,6 +1051,7 @@ export const SLUG_REGISTRY: PageSlugMapping[] = [
       ja: 'akai-kabegami',
       ko: 'ppalgan-bae-gyeong-hwamyeon',
       ru: 'krasnye-oboi',
+      ar: 'khalfiyyat-hamra',
     },
   },
 
@@ -1021,6 +1073,7 @@ export const SLUG_REGISTRY: PageSlugMapping[] = [
       ja: 'sora-haikei',
       ko: 'haneul-bae-gyeong',
       ru: 'fon-nebo',
+      ar: 'khalfiyyat-sama',
     },
   },
   {
@@ -1040,6 +1093,7 @@ export const SLUG_REGISTRY: PageSlugMapping[] = [
       ja: 'guradeshon-haikei',
       ko: 'geuradae-isyeon-bae-gyeong',
       ru: 'fon-gradient',
+      ar: 'khalfiyyat-tadarruj',
     },
   },
   {
@@ -1059,6 +1113,7 @@ export const SLUG_REGISTRY: PageSlugMapping[] = [
       ja: 'uchuu-haikei',
       ko: 'uju-bae-gyeong',
       ru: 'fon-kosmos',
+      ar: 'khalfiyyat-fada',
     },
   },
   {
@@ -1078,6 +1133,7 @@ export const SLUG_REGISTRY: PageSlugMapping[] = [
       ja: 'mori-haikei',
       ko: 'sup-bae-gyeong',
       ru: 'fon-les',
+      ar: 'khalfiyyat-ghaba',
     },
   },
   {
@@ -1097,6 +1153,7 @@ export const SLUG_REGISTRY: PageSlugMapping[] = [
       ja: 'honoo-haikei',
       ko: 'bul-bae-gyeong',
       ru: 'fon-ogon',
+      ar: 'khalfiyyat-nar',
     },
   },
   {
@@ -1116,6 +1173,7 @@ export const SLUG_REGISTRY: PageSlugMapping[] = [
       ja: 'mokume-haikei',
       ko: 'namu-bae-gyeong',
       ru: 'fon-derevo',
+      ar: 'khalfiyyat-khashab',
     },
   },
   {
@@ -1135,6 +1193,7 @@ export const SLUG_REGISTRY: PageSlugMapping[] = [
       ja: 'mizu-haikei',
       ko: 'mul-bae-gyeong',
       ru: 'fon-voda',
+      ar: 'khalfiyyat-ma',
     },
   },
   {
@@ -1154,6 +1213,7 @@ export const SLUG_REGISTRY: PageSlugMapping[] = [
       ja: 'kami-haikei',
       ko: 'jong-i-bae-gyeong',
       ru: 'fon-bumaga',
+      ar: 'khalfiyyat-waraq',
     },
   },
   {
@@ -1173,6 +1233,7 @@ export const SLUG_REGISTRY: PageSlugMapping[] = [
       ja: 'toshi-haikei',
       ko: 'dosi-bae-gyeong',
       ru: 'fon-gorod',
+      ar: 'khalfiyyat-madeena',
     },
   },
   {
@@ -1192,6 +1253,7 @@ export const SLUG_REGISTRY: PageSlugMapping[] = [
       ja: 'umi-haikei',
       ko: 'bada-bae-gyeong',
       ru: 'fon-okean',
+      ar: 'khalfiyyat-moheet',
     },
   },
   {
@@ -1211,6 +1273,7 @@ export const SLUG_REGISTRY: PageSlugMapping[] = [
       ja: 'ginga-haikei',
       ko: 'eunhasu-bae-gyeong',
       ru: 'fon-galaktika',
+      ar: 'khalfiyyat-majara',
     },
   },
   {
@@ -1230,6 +1293,7 @@ export const SLUG_REGISTRY: PageSlugMapping[] = [
       ja: 'yuuyake-haikei',
       ko: 'noeul-bae-gyeong',
       ru: 'fon-zakat',
+      ar: 'khalfiyyat-ghuroob',
     },
   },
   {
@@ -1249,6 +1313,7 @@ export const SLUG_REGISTRY: PageSlugMapping[] = [
       ja: 'gin-haikei',
       ko: 'eunsaek-bae-gyeong',
       ru: 'fon-serebro',
+      ar: 'khalfiyyat-fidda',
     },
   },
   {
@@ -1268,6 +1333,7 @@ export const SLUG_REGISTRY: PageSlugMapping[] = [
       ja: 'yuki-haikei',
       ko: 'nun-bae-gyeong',
       ru: 'fon-sneg',
+      ar: 'khalfiyyat-thalj',
     },
   },
   {
@@ -1287,6 +1353,7 @@ export const SLUG_REGISTRY: PageSlugMapping[] = [
       ja: 'kabon-faiba-haikei',
       ko: 'kabon-seomyu-bae-gyeong',
       ru: 'fon-uglerodnoe-volokno',
+      ar: 'khalfiyyat-alyāf-al-karbon',
     },
   },
   {
@@ -1306,6 +1373,7 @@ export const SLUG_REGISTRY: PageSlugMapping[] = [
       ja: 'konkurito-haikei',
       ko: 'konkeuriteu-bae-gyeong',
       ru: 'fon-beton',
+      ar: 'khalfiyyat-kharsana',
     },
   },
 
@@ -1327,6 +1395,7 @@ export const SLUG_REGISTRY: PageSlugMapping[] = [
       ja: 'noto-pasokon-gamen-souji-houhou',
       ko: 'noteubuk-hwamyeon-anjeon-cheongso-beop',
       ru: 'kak-bezopasno-pochistit-ekran-noutbuka',
+      ar: 'kayfa-tunazzif-shashat-al-hasoub-bi-aman',
     },
   },
   {
@@ -1346,6 +1415,7 @@ export const SLUG_REGISTRY: PageSlugMapping[] = [
       ja: 'iphone-monita-dot-nuke-kakunin-houhou',
       ko: 'iphone-moniteo-bullyang-hwaso-hwagin-beop',
       ru: 'kak-proverit-bitye-pikseli-na-iphone-i-monitore',
+      ar: 'kayfa-tafhas-al-biksilat-al-mayyita-iphone-wa-shasha',
     },
   },
   {
@@ -1365,6 +1435,7 @@ export const SLUG_REGISTRY: PageSlugMapping[] = [
       ja: 'shiroi-gamen-ringu-raito-daiyou',
       ko: 'hayan-hwamyeon-ring-laiteu-daeche',
       ru: 'mozhet-li-belyj-ekran-zamenit-kolcevuyu-lampu',
+      ar: 'hal-yumkin-li-al-shasha-al-bayda-an-takoon-idaat-zoom',
     },
   },
   {
@@ -1384,6 +1455,7 @@ export const SLUG_REGISTRY: PageSlugMapping[] = [
       ja: 'oled-yaki-tsuki-genin-taisaku-test',
       ko: 'oled-beonin-won-in-haegyeol-teseuteu',
       ru: 'vygoranie-oled-prichiny-profilaktika-i-test',
+      ar: 'asbab-ihtiraq-oled-wa-kayfiyyat-al-fahs',
     },
   },
   {
@@ -1403,6 +1475,7 @@ export const SLUG_REGISTRY: PageSlugMapping[] = [
       ja: 'bakku-raito-more-ips-guro-chigai',
       ko: 'bissaem-ips-geullou-chaijeom',
       ru: 'zasvety-matricy-i-ips-glow-v-chem-raznica',
+      ar: 'al-farq-bayna-tasarrub-al-idaa-wa-ips-glow',
     },
   },
   {
@@ -1422,6 +1495,7 @@ export const SLUG_REGISTRY: PageSlugMapping[] = [
       ja: 'pasokon-taburetto-toresu-dai-henkan',
       ko: 'noteubuk-taebeullit-laiteubakseu-byeonhwan',
       ru: 'kak-prevratit-ekran-v-kopirovalnyj-lajtboks',
+      ar: 'tahweel-al-hasoub-ila-sandouq-idaa-li-al-shaff',
     },
   },
   {
@@ -1441,6 +1515,7 @@ export const SLUG_REGISTRY: PageSlugMapping[] = [
       ja: 'monita-shikido-kido-kintousei-test',
       ko: 'moniteo-saek-sang-hwi-do-gyun-il-do-teseuteu',
       ru: 'test-ravnomernosti-podsvetki-i-cveta-monitora',
+      ar: 'fahs-tajanus-al-alwan-wa-al-idaa-li-al-shasha',
     },
   },
   {
@@ -1460,6 +1535,7 @@ export const SLUG_REGISTRY: PageSlugMapping[] = [
       ja: 'gamen-chiratsuki-pwm-me-no-tsukare-test',
       ko: 'hwamyeon-kkambag-im-pwm-nun-pi-lo-teseuteu',
       ru: 'mercanie-ekrana-shim-i-ustalost-glaz-test',
+      ar: 'wamiyad-al-shasha-pwm-wa-ijhad-al-ayn-fahs',
     },
   },
   {
@@ -1479,6 +1555,7 @@ export const SLUG_REGISTRY: PageSlugMapping[] = [
       ja: 'akai-gamen-anji-junou-tenmon-gaido',
       ko: 'ppalgan-hwamyeon-yagan-si-ryeok-cheonmun-gaideu',
       ru: 'krasnyj-ekran-dlya-nochnogo-zreniya-i-astronomii',
+      ar: 'al-shasha-al-hamra-li-al-ruya-al-layliyya-wa-ilm-al-falak',
     },
   },
   {
@@ -1498,6 +1575,7 @@ export const SLUG_REGISTRY: PageSlugMapping[] = [
       ja: 'gurin-sukurin-haikei-shoumei-zoom-haishin',
       ko: 'geurin-seukeurin-jomyeong-zoom-bangsong',
       ru: 'osveshchenie-hromakeya-dlya-strimov-i-zoom',
+      ar: 'idaat-al-kroma-al-khadra-li-al-bith-wa-zoom',
     },
   },
   {
@@ -1517,6 +1595,7 @@ export const SLUG_REGISTRY: PageSlugMapping[] = [
       ja: 'kuroi-gamen-oled-setsuden-batteri-setsuyaku',
       ko: 'geom-eun-hwamyeon-oled-baeteori-jeol-yak',
       ru: 'ekonomiya-batarei-s-chernym-ekranom-na-oled',
+      ar: 'tawfeer-al-battariyya-ma-al-shasha-al-sawda-oled',
     },
   },
   {
@@ -1536,6 +1615,7 @@ export const SLUG_REGISTRY: PageSlugMapping[] = [
       ja: 'makuro-shouhin-satsuei-gamen-shoumei',
       ko: 'maekeuro-sa-ang-pum-chwal-yeong-hwamyeon-jomyeong',
       ru: 'svet-ot-ekrana-dlya-makro-i-predmetnoj-semki',
+      ar: 'idaat-al-shasha-li-tasweer-al-makro-wa-al-muntajat',
     },
   },
   {
@@ -1555,6 +1635,7 @@ export const SLUG_REGISTRY: PageSlugMapping[] = [
       ja: 'gure-gamen-kamera-howaito-baransu-hosei',
       ko: 'hoesack-hwamyeon-kaemera-hwa-iteu-baelleonseu-bojeong',
       ru: 'kalibrovka-balansa-belogo-kamery-po-seromu-ekranu',
+      ar: 'dabut-tawazun-al-abyad-li-al-kamira-bi-al-shasha-al-ramadiyya',
     },
   },
   {
@@ -1574,6 +1655,7 @@ export const SLUG_REGISTRY: PageSlugMapping[] = [
       ja: 'deuaru-monita-sub-gamen-shoumei-katsuyou',
       ko: 'dyueol-moniteo-bojo-hwamyeon-jomyeong-hwalyong',
       ru: 'ergonomika-dvuh-monitorov-i-vtoroj-ekran-kak-svet',
+      ar: 'ergonomia-al-shashatayn-wa-istikhdam-al-shasha-al-thanawiyya-ka-daw',
     },
   },
   {
@@ -1593,6 +1675,7 @@ export const SLUG_REGISTRY: PageSlugMapping[] = [
       ja: 'rgb-saikuru-dot-ochi-shufuku-houhou',
       ko: 'rgb-saeksang-sunhwan-hwaso-boggui',
       ru: 'kak-vosstanovit-zastryavshie-pikseli-cherez-rgb',
+      ar: 'kayfiyyat-islaah-al-biksilat-al-aliqa-bi-dawrat-rgb',
     },
   },
   {
@@ -1612,6 +1695,7 @@ export const SLUG_REGISTRY: PageSlugMapping[] = [
       ja: 'gamen-akarusa-hiru-yoru-me-no-futan-keigen',
       ko: 'hwamyeon-balkgi-nun-pyeon-an-ham-juyaga',
       ru: 'yarkost-ekrana-i-komfort-dlya-glaz-dnem-i-nochyu',
+      ar: 'sutoo-al-shasha-wa-rahat-al-ayn-laylan-wa-naharan',
     },
   },
   {
@@ -1631,6 +1715,7 @@ export const SLUG_REGISTRY: PageSlugMapping[] = [
       ja: 'zen-gamen-kara-shuuchuu-pomodoro-katsuyou',
       ko: 'jeonche-hwamyeon-saeksang-mollip-pomodoro',
       ru: 'polnoekrannye-cveta-dlya-koncentracii-i-pomodoro',
+      ar: 'al-shashat-al-mulawwana-li-al-tarkeez-wa-pomodoro',
     },
   },
   {
@@ -1650,6 +1735,7 @@ export const SLUG_REGISTRY: PageSlugMapping[] = [
       ja: 'monita-gaso-mitsudo-ppi-4k-8k-kabegami',
       ko: 'moniteo-hwaso-mild-o-ppi-4k-8k-bae-gyeong-hwamyeon',
       ru: 'plotnost-pikselej-ppi-i-oboi-4k-8k-dlya-monitora',
+      ar: 'katheefat-al-biksilat-ppi-wa-khalfiyyat-4k-8k',
     },
   },
   {
@@ -1669,6 +1755,7 @@ export const SLUG_REGISTRY: PageSlugMapping[] = [
       ja: 'kounyuu-mae-noto-pasokon-disupurei-kensa',
       ko: 'gumae-jeon-noteubuk-diseupeullei-geomsa',
       ru: 'kak-proverit-ekran-noutbuka-pered-pokupkoj',
+      ar: 'kayfiyyat-fahs-shashat-al-laptop-qabla-al-shira',
     },
   },
   {
@@ -1688,6 +1775,7 @@ export const SLUG_REGISTRY: PageSlugMapping[] = [
       ja: 'paneru-shurui-hikaku-oled-ips-va-tn',
       ko: 'diseupeullei-paeneol-bigyo-oled-ips-va-tn',
       ru: 'sravnenie-tipov-matric-oled-ips-va-tn',
+      ar: 'muqarana-anwa-al-lawhat-oled-ips-va-tn',
     },
   },
 
@@ -1709,6 +1797,7 @@ export const SLUG_REGISTRY: PageSlugMapping[] = [
       ja: 'site-ni-tsuite',
       ko: 'sogae',
       ru: 'o-nas',
+      ar: 'man-nahnu',
     },
   },
   {
@@ -1728,6 +1817,7 @@ export const SLUG_REGISTRY: PageSlugMapping[] = [
       ja: 'otoiawase',
       ko: 'mun-ui',
       ru: 'kontakty',
+      ar: 'ittasil-bina',
     },
   },
   {
@@ -1747,6 +1837,7 @@ export const SLUG_REGISTRY: PageSlugMapping[] = [
       ja: 'puraibashi-porishi',
       ko: 'gaein-jeongbo-cheoribangchim',
       ru: 'politika-konfidencialnosti',
+      ar: 'siyasat-al-khususiyya',
     },
   },
   {
@@ -1766,6 +1857,7 @@ export const SLUG_REGISTRY: PageSlugMapping[] = [
       ja: 'riyou-kiyaku',
       ko: 'iyong-yag-gwan',
       ru: 'usloviya-ispolzovaniya',
+      ar: 'shuroot-al-istikhdam',
     },
   },
   {
@@ -1785,6 +1877,7 @@ export const SLUG_REGISTRY: PageSlugMapping[] = [
       ja: 'kukkii-porishi',
       ko: 'kuki-jeongchaek',
       ru: 'politika-fajlov-cookie',
+      ar: 'siyasat-malaffat-tarreef-al-irtibat',
     },
   },
   {
@@ -1804,6 +1897,7 @@ export const SLUG_REGISTRY: PageSlugMapping[] = [
       ja: 'raisensu',
       ko: 'laiseonseu',
       ru: 'licenziya',
+      ar: 'al-tarkhees',
     },
   },
 ];

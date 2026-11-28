@@ -19,6 +19,7 @@ export const PUBLISHED_LANGUAGES: Record<string, LanguageInfo> = {
   ja: { code: 'ja', name: '日本語', dir: 'ltr' },
   ko: { code: 'ko', name: '한국어', dir: 'ltr' },
   ru: { code: 'ru', name: 'Русский', dir: 'ltr' },
+  ar: { code: 'ar', name: 'العربية', dir: 'rtl' },
 };
 
 export const DEFAULT_LANGUAGE = 'en';
