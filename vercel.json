@@ -8,8 +8,848 @@
       "permanent": true
     },
     {
+      "source": "/white-screen",
+      "destination": "/",
+      "permanent": true
+    },
+    {
       "source": "/white-screen/",
       "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/es",
+      "destination": "/es/",
+      "permanent": true
+    },
+    {
+      "source": "/fr",
+      "destination": "/fr/",
+      "permanent": true
+    },
+    {
+      "source": "/de",
+      "destination": "/de/",
+      "permanent": true
+    },
+    {
+      "source": "/pt",
+      "destination": "/pt/",
+      "permanent": true
+    },
+    {
+      "source": "/id",
+      "destination": "/id/",
+      "permanent": true
+    },
+    {
+      "source": "/it",
+      "destination": "/it/",
+      "permanent": true
+    },
+    {
+      "source": "/nl",
+      "destination": "/nl/",
+      "permanent": true
+    },
+    {
+      "source": "/pl",
+      "destination": "/pl/",
+      "permanent": true
+    },
+    {
+      "source": "/tr",
+      "destination": "/tr/",
+      "permanent": true
+    },
+    {
+      "source": "/ja",
+      "destination": "/ja/",
+      "permanent": true
+    },
+    {
+      "source": "/ko",
+      "destination": "/ko/",
+      "permanent": true
+    },
+    {
+      "source": "/ru",
+      "destination": "/ru/",
+      "permanent": true
+    },
+    {
+      "source": "/ar",
+      "destination": "/ar/",
+      "permanent": true
+    },
+    {
+      "source": "/es/about",
+      "destination": "/es/acerca-de/",
+      "permanent": true
+    },
+    {
+      "source": "/es/about/",
+      "destination": "/es/acerca-de/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/about",
+      "destination": "/fr/a-propos/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/about/",
+      "destination": "/fr/a-propos/",
+      "permanent": true
+    },
+    {
+      "source": "/de/about",
+      "destination": "/de/ueber-uns/",
+      "permanent": true
+    },
+    {
+      "source": "/de/about/",
+      "destination": "/de/ueber-uns/",
+      "permanent": true
+    },
+    {
+      "source": "/pt/about",
+      "destination": "/pt/sobre/",
+      "permanent": true
+    },
+    {
+      "source": "/pt/about/",
+      "destination": "/pt/sobre/",
+      "permanent": true
+    },
+    {
+      "source": "/id/about",
+      "destination": "/id/tentang-kami/",
+      "permanent": true
+    },
+    {
+      "source": "/id/about/",
+      "destination": "/id/tentang-kami/",
+      "permanent": true
+    },
+    {
+      "source": "/it/about",
+      "destination": "/it/chi-siamo/",
+      "permanent": true
+    },
+    {
+      "source": "/it/about/",
+      "destination": "/it/chi-siamo/",
+      "permanent": true
+    },
+    {
+      "source": "/nl/about",
+      "destination": "/nl/over-ons/",
+      "permanent": true
+    },
+    {
+      "source": "/nl/about/",
+      "destination": "/nl/over-ons/",
+      "permanent": true
+    },
+    {
+      "source": "/pl/about",
+      "destination": "/pl/o-nas/",
+      "permanent": true
+    },
+    {
+      "source": "/pl/about/",
+      "destination": "/pl/o-nas/",
+      "permanent": true
+    },
+    {
+      "source": "/tr/about",
+      "destination": "/tr/hakkimizda/",
+      "permanent": true
+    },
+    {
+      "source": "/tr/about/",
+      "destination": "/tr/hakkimizda/",
+      "permanent": true
+    },
+    {
+      "source": "/ja/about",
+      "destination": "/ja/site-ni-tsuite/",
+      "permanent": true
+    },
+    {
+      "source": "/ja/about/",
+      "destination": "/ja/site-ni-tsuite/",
+      "permanent": true
+    },
+    {
+      "source": "/ko/about",
+      "destination": "/ko/sogae/",
+      "permanent": true
+    },
+    {
+      "source": "/ko/about/",
+      "destination": "/ko/sogae/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/about",
+      "destination": "/ru/o-nas/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/about/",
+      "destination": "/ru/o-nas/",
+      "permanent": true
+    },
+    {
+      "source": "/ar/about",
+      "destination": "/ar/man-nahnu/",
+      "permanent": true
+    },
+    {
+      "source": "/ar/about/",
+      "destination": "/ar/man-nahnu/",
+      "permanent": true
+    },
+    {
+      "source": "/es/contact",
+      "destination": "/es/contacto/",
+      "permanent": true
+    },
+    {
+      "source": "/es/contact/",
+      "destination": "/es/contacto/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/contact",
+      "destination": "/fr/contact/",
+      "permanent": true
+    },
+    {
+      "source": "/de/contact",
+      "destination": "/de/kontakt/",
+      "permanent": true
+    },
+    {
+      "source": "/de/contact/",
+      "destination": "/de/kontakt/",
+      "permanent": true
+    },
+    {
+      "source": "/pt/contact",
+      "destination": "/pt/contato/",
+      "permanent": true
+    },
+    {
+      "source": "/pt/contact/",
+      "destination": "/pt/contato/",
+      "permanent": true
+    },
+    {
+      "source": "/id/contact",
+      "destination": "/id/kontak/",
+      "permanent": true
+    },
+    {
+      "source": "/id/contact/",
+      "destination": "/id/kontak/",
+      "permanent": true
+    },
+    {
+      "source": "/it/contact",
+      "destination": "/it/contatti/",
+      "permanent": true
+    },
+    {
+      "source": "/it/contact/",
+      "destination": "/it/contatti/",
+      "permanent": true
+    },
+    {
+      "source": "/nl/contact",
+      "destination": "/nl/contact/",
+      "permanent": true
+    },
+    {
+      "source": "/pl/contact",
+      "destination": "/pl/kontakt/",
+      "permanent": true
+    },
+    {
+      "source": "/pl/contact/",
+      "destination": "/pl/kontakt/",
+      "permanent": true
+    },
+    {
+      "source": "/tr/contact",
+      "destination": "/tr/iletisim/",
+      "permanent": true
+    },
+    {
+      "source": "/tr/contact/",
+      "destination": "/tr/iletisim/",
+      "permanent": true
+    },
+    {
+      "source": "/ja/contact",
+      "destination": "/ja/otoiawase/",
+      "permanent": true
+    },
+    {
+      "source": "/ja/contact/",
+      "destination": "/ja/otoiawase/",
+      "permanent": true
+    },
+    {
+      "source": "/ko/contact",
+      "destination": "/ko/mun-ui/",
+      "permanent": true
+    },
+    {
+      "source": "/ko/contact/",
+      "destination": "/ko/mun-ui/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/contact",
+      "destination": "/ru/kontakty/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/contact/",
+      "destination": "/ru/kontakty/",
+      "permanent": true
+    },
+    {
+      "source": "/ar/contact",
+      "destination": "/ar/ittasil-bina/",
+      "permanent": true
+    },
+    {
+      "source": "/ar/contact/",
+      "destination": "/ar/ittasil-bina/",
+      "permanent": true
+    },
+    {
+      "source": "/es/privacy-policy",
+      "destination": "/es/politica-de-privacidad/",
+      "permanent": true
+    },
+    {
+      "source": "/es/privacy-policy/",
+      "destination": "/es/politica-de-privacidad/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/privacy-policy",
+      "destination": "/fr/politique-de-confidentialite/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/privacy-policy/",
+      "destination": "/fr/politique-de-confidentialite/",
+      "permanent": true
+    },
+    {
+      "source": "/de/privacy-policy",
+      "destination": "/de/datenschutz/",
+      "permanent": true
+    },
+    {
+      "source": "/de/privacy-policy/",
+      "destination": "/de/datenschutz/",
+      "permanent": true
+    },
+    {
+      "source": "/pt/privacy-policy",
+      "destination": "/pt/politica-de-privacidade/",
+      "permanent": true
+    },
+    {
+      "source": "/pt/privacy-policy/",
+      "destination": "/pt/politica-de-privacidade/",
+      "permanent": true
+    },
+    {
+      "source": "/id/privacy-policy",
+      "destination": "/id/kebijakan-privasi/",
+      "permanent": true
+    },
+    {
+      "source": "/id/privacy-policy/",
+      "destination": "/id/kebijakan-privasi/",
+      "permanent": true
+    },
+    {
+      "source": "/it/privacy-policy",
+      "destination": "/it/informativa-sulla-privacy/",
+      "permanent": true
+    },
+    {
+      "source": "/it/privacy-policy/",
+      "destination": "/it/informativa-sulla-privacy/",
+      "permanent": true
+    },
+    {
+      "source": "/nl/privacy-policy",
+      "destination": "/nl/privacybeleid/",
+      "permanent": true
+    },
+    {
+      "source": "/nl/privacy-policy/",
+      "destination": "/nl/privacybeleid/",
+      "permanent": true
+    },
+    {
+      "source": "/pl/privacy-policy",
+      "destination": "/pl/polityka-prywatnosci/",
+      "permanent": true
+    },
+    {
+      "source": "/pl/privacy-policy/",
+      "destination": "/pl/polityka-prywatnosci/",
+      "permanent": true
+    },
+    {
+      "source": "/tr/privacy-policy",
+      "destination": "/tr/gizlilik-politikasi/",
+      "permanent": true
+    },
+    {
+      "source": "/tr/privacy-policy/",
+      "destination": "/tr/gizlilik-politikasi/",
+      "permanent": true
+    },
+    {
+      "source": "/ja/privacy-policy",
+      "destination": "/ja/puraibashi-porishi/",
+      "permanent": true
+    },
+    {
+      "source": "/ja/privacy-policy/",
+      "destination": "/ja/puraibashi-porishi/",
+      "permanent": true
+    },
+    {
+      "source": "/ko/privacy-policy",
+      "destination": "/ko/gaein-jeongbo-cheoribangchim/",
+      "permanent": true
+    },
+    {
+      "source": "/ko/privacy-policy/",
+      "destination": "/ko/gaein-jeongbo-cheoribangchim/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/privacy-policy",
+      "destination": "/ru/politika-konfidencialnosti/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/privacy-policy/",
+      "destination": "/ru/politika-konfidencialnosti/",
+      "permanent": true
+    },
+    {
+      "source": "/ar/privacy-policy",
+      "destination": "/ar/siyasat-al-khususiyya/",
+      "permanent": true
+    },
+    {
+      "source": "/ar/privacy-policy/",
+      "destination": "/ar/siyasat-al-khususiyya/",
+      "permanent": true
+    },
+    {
+      "source": "/es/terms-and-conditions",
+      "destination": "/es/terminos-y-condiciones/",
+      "permanent": true
+    },
+    {
+      "source": "/es/terms-and-conditions/",
+      "destination": "/es/terminos-y-condiciones/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/terms-and-conditions",
+      "destination": "/fr/conditions-generales/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/terms-and-conditions/",
+      "destination": "/fr/conditions-generales/",
+      "permanent": true
+    },
+    {
+      "source": "/de/terms-and-conditions",
+      "destination": "/de/agb/",
+      "permanent": true
+    },
+    {
+      "source": "/de/terms-and-conditions/",
+      "destination": "/de/agb/",
+      "permanent": true
+    },
+    {
+      "source": "/pt/terms-and-conditions",
+      "destination": "/pt/termos-e-condicoes/",
+      "permanent": true
+    },
+    {
+      "source": "/pt/terms-and-conditions/",
+      "destination": "/pt/termos-e-condicoes/",
+      "permanent": true
+    },
+    {
+      "source": "/id/terms-and-conditions",
+      "destination": "/id/syarat-dan-ketentuan/",
+      "permanent": true
+    },
+    {
+      "source": "/id/terms-and-conditions/",
+      "destination": "/id/syarat-dan-ketentuan/",
+      "permanent": true
+    },
+    {
+      "source": "/it/terms-and-conditions",
+      "destination": "/it/termini-e-condizioni/",
+      "permanent": true
+    },
+    {
+      "source": "/it/terms-and-conditions/",
+      "destination": "/it/termini-e-condizioni/",
+      "permanent": true
+    },
+    {
+      "source": "/nl/terms-and-conditions",
+      "destination": "/nl/algemene-voorwaarden/",
+      "permanent": true
+    },
+    {
+      "source": "/nl/terms-and-conditions/",
+      "destination": "/nl/algemene-voorwaarden/",
+      "permanent": true
+    },
+    {
+      "source": "/pl/terms-and-conditions",
+      "destination": "/pl/regulamin/",
+      "permanent": true
+    },
+    {
+      "source": "/pl/terms-and-conditions/",
+      "destination": "/pl/regulamin/",
+      "permanent": true
+    },
+    {
+      "source": "/tr/terms-and-conditions",
+      "destination": "/tr/kullanim-kosullari/",
+      "permanent": true
+    },
+    {
+      "source": "/tr/terms-and-conditions/",
+      "destination": "/tr/kullanim-kosullari/",
+      "permanent": true
+    },
+    {
+      "source": "/ja/terms-and-conditions",
+      "destination": "/ja/riyou-kiyaku/",
+      "permanent": true
+    },
+    {
+      "source": "/ja/terms-and-conditions/",
+      "destination": "/ja/riyou-kiyaku/",
+      "permanent": true
+    },
+    {
+      "source": "/ko/terms-and-conditions",
+      "destination": "/ko/iyong-yag-gwan/",
+      "permanent": true
+    },
+    {
+      "source": "/ko/terms-and-conditions/",
+      "destination": "/ko/iyong-yag-gwan/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/terms-and-conditions",
+      "destination": "/ru/usloviya-ispolzovaniya/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/terms-and-conditions/",
+      "destination": "/ru/usloviya-ispolzovaniya/",
+      "permanent": true
+    },
+    {
+      "source": "/ar/terms-and-conditions",
+      "destination": "/ar/shuroot-al-istikhdam/",
+      "permanent": true
+    },
+    {
+      "source": "/ar/terms-and-conditions/",
+      "destination": "/ar/shuroot-al-istikhdam/",
+      "permanent": true
+    },
+    {
+      "source": "/es/cookie-policy",
+      "destination": "/es/politica-de-cookies/",
+      "permanent": true
+    },
+    {
+      "source": "/es/cookie-policy/",
+      "destination": "/es/politica-de-cookies/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/cookie-policy",
+      "destination": "/fr/politique-de-cookies/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/cookie-policy/",
+      "destination": "/fr/politique-de-cookies/",
+      "permanent": true
+    },
+    {
+      "source": "/de/cookie-policy",
+      "destination": "/de/cookie-richtlinie/",
+      "permanent": true
+    },
+    {
+      "source": "/de/cookie-policy/",
+      "destination": "/de/cookie-richtlinie/",
+      "permanent": true
+    },
+    {
+      "source": "/pt/cookie-policy",
+      "destination": "/pt/politica-de-cookies/",
+      "permanent": true
+    },
+    {
+      "source": "/pt/cookie-policy/",
+      "destination": "/pt/politica-de-cookies/",
+      "permanent": true
+    },
+    {
+      "source": "/id/cookie-policy",
+      "destination": "/id/kebijakan-cookie/",
+      "permanent": true
+    },
+    {
+      "source": "/id/cookie-policy/",
+      "destination": "/id/kebijakan-cookie/",
+      "permanent": true
+    },
+    {
+      "source": "/it/cookie-policy",
+      "destination": "/it/politica-sui-cookie/",
+      "permanent": true
+    },
+    {
+      "source": "/it/cookie-policy/",
+      "destination": "/it/politica-sui-cookie/",
+      "permanent": true
+    },
+    {
+      "source": "/nl/cookie-policy",
+      "destination": "/nl/cookiebeleid/",
+      "permanent": true
+    },
+    {
+      "source": "/nl/cookie-policy/",
+      "destination": "/nl/cookiebeleid/",
+      "permanent": true
+    },
+    {
+      "source": "/pl/cookie-policy",
+      "destination": "/pl/polityka-cookies/",
+      "permanent": true
+    },
+    {
+      "source": "/pl/cookie-policy/",
+      "destination": "/pl/polityka-cookies/",
+      "permanent": true
+    },
+    {
+      "source": "/tr/cookie-policy",
+      "destination": "/tr/cerez-politikasi/",
+      "permanent": true
+    },
+    {
+      "source": "/tr/cookie-policy/",
+      "destination": "/tr/cerez-politikasi/",
+      "permanent": true
+    },
+    {
+      "source": "/ja/cookie-policy",
+      "destination": "/ja/kukkii-porishi/",
+      "permanent": true
+    },
+    {
+      "source": "/ja/cookie-policy/",
+      "destination": "/ja/kukkii-porishi/",
+      "permanent": true
+    },
+    {
+      "source": "/ko/cookie-policy",
+      "destination": "/ko/kuki-jeongchaek/",
+      "permanent": true
+    },
+    {
+      "source": "/ko/cookie-policy/",
+      "destination": "/ko/kuki-jeongchaek/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/cookie-policy",
+      "destination": "/ru/politika-fajlov-cookie/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/cookie-policy/",
+      "destination": "/ru/politika-fajlov-cookie/",
+      "permanent": true
+    },
+    {
+      "source": "/ar/cookie-policy",
+      "destination": "/ar/siyasat-malaffat-tarreef-al-irtibat/",
+      "permanent": true
+    },
+    {
+      "source": "/ar/cookie-policy/",
+      "destination": "/ar/siyasat-malaffat-tarreef-al-irtibat/",
+      "permanent": true
+    },
+    {
+      "source": "/es/license",
+      "destination": "/es/licencia/",
+      "permanent": true
+    },
+    {
+      "source": "/es/license/",
+      "destination": "/es/licencia/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/license",
+      "destination": "/fr/licence/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/license/",
+      "destination": "/fr/licence/",
+      "permanent": true
+    },
+    {
+      "source": "/de/license",
+      "destination": "/de/lizenz/",
+      "permanent": true
+    },
+    {
+      "source": "/de/license/",
+      "destination": "/de/lizenz/",
+      "permanent": true
+    },
+    {
+      "source": "/pt/license",
+      "destination": "/pt/licenca/",
+      "permanent": true
+    },
+    {
+      "source": "/pt/license/",
+      "destination": "/pt/licenca/",
+      "permanent": true
+    },
+    {
+      "source": "/id/license",
+      "destination": "/id/lisensi/",
+      "permanent": true
+    },
+    {
+      "source": "/id/license/",
+      "destination": "/id/lisensi/",
+      "permanent": true
+    },
+    {
+      "source": "/it/license",
+      "destination": "/it/licenza/",
+      "permanent": true
+    },
+    {
+      "source": "/it/license/",
+      "destination": "/it/licenza/",
+      "permanent": true
+    },
+    {
+      "source": "/nl/license",
+      "destination": "/nl/licentie/",
+      "permanent": true
+    },
+    {
+      "source": "/nl/license/",
+      "destination": "/nl/licentie/",
+      "permanent": true
+    },
+    {
+      "source": "/pl/license",
+      "destination": "/pl/licencja/",
+      "permanent": true
+    },
+    {
+      "source": "/pl/license/",
+      "destination": "/pl/licencja/",
+      "permanent": true
+    },
+    {
+      "source": "/tr/license",
+      "destination": "/tr/lisans/",
+      "permanent": true
+    },
+    {
+      "source": "/tr/license/",
+      "destination": "/tr/lisans/",
+      "permanent": true
+    },
+    {
+      "source": "/ja/license",
+      "destination": "/ja/raisensu/",
+      "permanent": true
+    },
+    {
+      "source": "/ja/license/",
+      "destination": "/ja/raisensu/",
+      "permanent": true
+    },
+    {
+      "source": "/ko/license",
+      "destination": "/ko/laiseonseu/",
+      "permanent": true
+    },
+    {
+      "source": "/ko/license/",
+      "destination": "/ko/laiseonseu/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/license",
+      "destination": "/ru/licenziya/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/license/",
+      "destination": "/ru/licenziya/",
+      "permanent": true
+    },
+    {
+      "source": "/ar/license",
+      "destination": "/ar/al-tarkhees/",
+      "permanent": true
+    },
+    {
+      "source": "/ar/license/",
+      "destination": "/ar/al-tarkhees/",
       "permanent": true
     }
   ],
