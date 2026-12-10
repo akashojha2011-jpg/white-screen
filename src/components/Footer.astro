@@ -1,7 +1,13 @@
 ---
 import type { LanguageCode } from '../i18n/config';
 import { getUI } from '../i18n/ui';
+import { getExtraUI } from '../i18n/extraUi';
 import { getRelativePath } from '../i18n/slugs';
+import { getColorById } from '../content/colors';
+import { getToolById } from '../content/tools';
+import { getWallpaperById } from '../content/wallpapers';
+import { getThemeById } from '../content/themes';
+import { getGuideById } from '../content/guides';
 
 export interface Props {
   lang: LanguageCode;
@@ -9,56 +15,88 @@ export interface Props {
 
 const { lang } = Astro.props;
 const ui = getUI(lang);
+const extraUi = getExtraUI(lang);
 
-// Localized links helper
 const link = (id: string) => getRelativePath(id, lang);
 
+const colorIds = [
+  'black-screen',
+  'blue-screen',
+  'green-screen',
+  'red-screen',
+  'yellow-screen',
+  'orange-screen',
+  'pink-screen',
+  'purple-screen',
+  'grey-screen',
+];
+
 const topColors = [
-  { id: 'white-screen', name: 'White' },
-  { id: 'black-screen', name: 'Black' },
-  { id: 'blue-screen', name: 'Blue' },
-  { id: 'green-screen', name: 'Green' },
-  { id: 'red-screen', name: 'Red' },
-  { id: 'yellow-screen', name: 'Yellow' },
-  { id: 'orange-screen', name: 'Orange' },
-  { id: 'pink-screen', name: 'Pink' },
-  { id: 'purple-screen', name: 'Purple' },
-  { id: 'gold-screen', name: 'Gold' },
-  { id: 'grey-screen', name: 'Grey' },
-  { id: 'cyan-screen', name: 'Cyan' },
+  { id: 'home', name: ui.nav.home },
+  ...colorIds.map((id) => ({
+    id,
+    name: getColorById(id)?.names[lang] || getColorById(id)?.names.en || id,
+  })),
+  { id: 'colors', name: ui.nav.colors },
 ];
 
-const topTools = [
-  { id: 'dead-pixel-test', name: 'Dead Pixel Test' },
-  { id: 'screen-cleaning', name: 'Screen Cleaning Mode' },
-  { id: 'zoom-ring-light', name: 'Zoom Ring Light' },
-  { id: 'webcam-light', name: 'Webcam Fill Light' },
-  { id: 'backlight-bleed-test', name: 'Backlight Bleed Test' },
-  { id: 'oled-burn-in-test', name: 'OLED Burn-in Test' },
-  { id: 'screen-flicker-test', name: 'Screen Flicker Test' },
-  { id: 'monitor-uniformity-test', name: 'Uniformity Test' },
-  { id: 'tracing-lightbox', name: 'Tracing Lightbox' },
-  { id: 'fullscreen-rgb-cycle', name: 'RGB Auto Cycle' },
+const toolIds = [
+  'dead-pixel-test',
+  'screen-cleaning',
+  'zoom-ring-light',
+  'backlight-bleed-test',
+  'oled-burn-in-test',
+  'screen-flicker-test',
+  'monitor-uniformity-test',
+  'tracing-lightbox',
+  'photography-backdrop',
+  'color-picker-fullscreen',
+  'fullscreen-rgb-cycle',
+  'screen-timer',
 ];
 
-const topWallpapersAndThemes = [
-  { id: 'white-wallpaper', name: 'White Wallpaper' },
-  { id: 'white-wallpaper-4k', name: '4K White Wallpaper' },
-  { id: 'black-wallpaper', name: 'Black Wallpaper' },
-  { id: 'sky-background', name: 'Sky Background' },
-  { id: 'gradient-background', name: 'Gradient Background' },
-  { id: 'space-background', name: 'Space Background' },
-  { id: 'forest-background', name: 'Forest Background' },
-  { id: 'ocean-background', name: 'Ocean Background' },
+const topTools = toolIds.map((id) => ({
+  id,
+  name: getToolById(id)?.names[lang] || getToolById(id)?.names.en || id,
+}));
+
+const wallpaperIds = [
+  'white-wallpaper',
+  'black-wallpaper',
+  'blue-wallpaper',
+  'green-wallpaper',
+  'red-wallpaper',
 ];
 
-const topGuides = [
-  { id: 'how-to-clean-laptop-screen-safely', name: 'How to Clean Laptop Screen' },
-  { id: 'how-to-check-dead-pixels-iphone-monitor', name: 'Check Dead Pixels on Monitor' },
-  { id: 'can-white-screen-work-as-ring-light', name: 'White Screen as Ring Light' },
-  { id: 'oled-burn-in-causes-fixes-test', name: 'OLED Burn-in Causes & Fixes' },
-  { id: 'backlight-bleed-vs-ips-glow', name: 'Backlight Bleed vs IPS Glow' },
-  { id: 'turn-laptop-tablet-into-tracing-lightbox', name: 'Turn Tablet into Lightbox' },
+const themeIds = [
+  'gradient-background',
+  'sky-background',
+  'space-background',
+  'sunset-background',
+  'paper-background',
+];
+
+const guideIds = [
+  'how-to-clean-laptop-screen-safely',
+  'how-to-check-dead-pixels-iphone-monitor',
+  'can-white-screen-work-as-ring-light',
+  'oled-burn-in-causes-fixes-test',
+];
+
+const topResources = [
+  ...wallpaperIds.map((id) => ({
+    id,
+    name: getWallpaperById(id)?.names[lang] || getWallpaperById(id)?.names.en || id,
+  })),
+  ...themeIds.map((id) => ({
+    id,
+    name: getThemeById(id)?.names[lang] || getThemeById(id)?.names.en || id,
+  })),
+  ...guideIds.map((id) => ({
+    id,
+    name: getGuideById(id)?.content[lang]?.h1 || getGuideById(id)?.content.en?.h1 || id,
+  })),
+  { id: 'guides', name: ui.nav.guides },
 ];
 
 const legalPages = [
@@ -138,17 +176,10 @@ const homePath = lang === 'en' ? '/' : `/${lang}/`;
           {ui.footer.resourcesColumn}
         </h3>
         <ul class="space-y-2 text-xs">
-          {topWallpapersAndThemes.map((w) => (
+          {topResources.map((r) => (
             <li>
-              <a href={link(w.id)} class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">
-                {w.name}
-              </a>
-            </li>
-          ))}
-          {topGuides.slice(0, 4).map((g) => (
-            <li>
-              <a href={link(g.id)} class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">
-                {g.name}
+              <a href={link(r.id)} class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">
+                {r.name}
               </a>
             </li>
           ))}
@@ -176,7 +207,7 @@ const homePath = lang === 'en' ? '/' : `/${lang}/`;
     <div class="mt-12 pt-8 border-t border-slate-200 dark:border-slate-800 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400 dark:text-slate-500">
       <p>© {new Date().getFullYear()} TheWhiteScreen.org. {ui.footer.allRightsReserved}</p>
       <div class="flex items-center gap-4">
-        <span>Static SSG • Zero Tracking • 100% Pre-rendered</span>
+        <span>{extraUi.footerTagline}</span>
       </div>
     </div>
   </div>

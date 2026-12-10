@@ -1,3 +1,4 @@
+import { patchLegalContent } from './legalAdsense';
 import { LEGAL_AR } from './legal_ar';
 import { LEGAL_RU } from './legal_ru';
 import { LEGAL_JA } from './legal_ja';
@@ -984,18 +985,25 @@ export const ALL_LEGALS: LegalDefinition[] = [
 export function getLegalById(id: string): LegalDefinition | undefined {
   const item = ALL_LEGALS.find(l => l.id === id);
   if (!item) return undefined;
+  const rawContent: Record<LanguageCode, LocalizedLegalContent> = {
+    ...item.content,
+    it: LEGAL_IT[id] || (item.content as any).it,
+    nl: LEGAL_NL[id] || (item.content as any).nl,
+    pl: LEGAL_PL[id] || (item.content as any).pl,
+    tr: LEGAL_TR[id] || (item.content as any).tr,
+    ja: LEGAL_JA[id] || (item.content as any).ja,
+    ko: LEGAL_KO[id] || (item.content as any).ko,
+    ru: LEGAL_RU[id] || (item.content as any).ru,
+    ar: LEGAL_AR[id] || (item.content as any).ar,
+  } as any;
+
+  const patched = {} as Record<LanguageCode, LocalizedLegalContent>;
+  for (const [langCode, val] of Object.entries(rawContent)) {
+    patched[langCode as LanguageCode] = patchLegalContent(id, langCode as LanguageCode, val) as LocalizedLegalContent;
+  }
+
   return {
     ...item,
-    content: {
-      ...item.content,
-      it: LEGAL_IT[id] || (item.content as any).it,
-      nl: LEGAL_NL[id] || (item.content as any).nl,
-      pl: LEGAL_PL[id] || (item.content as any).pl,
-      tr: LEGAL_TR[id] || (item.content as any).tr,
-      ja: LEGAL_JA[id] || (item.content as any).ja,
-      ko: LEGAL_KO[id] || (item.content as any).ko,
-      ru: LEGAL_RU[id] || (item.content as any).ru,
-      ar: LEGAL_AR[id] || (item.content as any).ar,
-    } as any,
+    content: patched,
   };
 }

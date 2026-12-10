@@ -98,14 +98,25 @@ const pageDescription = currentMeta.desc;
 const h1 = currentMeta.h1;
 const intro = whiteContent?.intro || '';
 
-const relatedTools = [
-  { id: 'black-screen', title: 'Black Screen', desc: 'OLED display testing & battery saving' },
-  { id: 'blue-screen', title: 'Blue Screen', desc: 'Detect stuck subpixels and enjoy cool ambient light' },
-  { id: 'green-screen', title: 'Green Screen', desc: 'Chroma key for video recording and streaming' },
-  { id: 'red-screen', title: 'Red Screen', desc: 'Preserve dark-adapted night vision' },
-  { id: 'dead-pixel-test', title: 'Dead Pixel Test', desc: 'Inspect panels with primary RGB colors' },
-  { id: 'zoom-ring-light', title: 'Zoom Ring Light', desc: 'Soft webcam lighting for video meetings' },
-];
+import { getToolById } from '../../content/tools';
+
+const relatedIds = ['black-screen', 'blue-screen', 'green-screen', 'red-screen', 'dead-pixel-test', 'zoom-ring-light'];
+const relatedTools = relatedIds.map((id) => {
+  const c = getColorById(id);
+  if (c) {
+    return {
+      id,
+      title: c.names[lang] || c.names.en,
+      desc: c.content[lang]?.metaDescription || '',
+    };
+  }
+  const t = getToolById(id);
+  return {
+    id,
+    title: t?.names[lang] || t?.names.en || id,
+    desc: t?.content[lang]?.metaDescription || '',
+  };
+});
 
 const faqs = whiteContent?.faqs || [];
 ---

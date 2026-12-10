@@ -118,6 +118,32 @@ for (const [englishId, langMap] of Object.entries(legalMappings)) {
   }
 }
 
+// Add 301 redirects for consolidated / removed thin pages
+const removedPath = path.resolve('scripts/data/removed-slug-redirects.json');
+if (fs.existsSync(removedPath)) {
+  const removedRedirects = JSON.parse(fs.readFileSync(removedPath, 'utf-8'));
+  lines.push('');
+  lines.push('# ============================================================================== #');
+  lines.push('# Consolidated Thin & Duplicate Pages -> Canonical Destinations (301)');
+  lines.push('# ============================================================================== #');
+  const seenVercel = new Set(vercelRedirects.map(r => r.source));
+  for (const r of removedRedirects) {
+    const noSlash = r.from.endsWith('/') && r.from !== '/' ? r.from.slice(0, -1) : r.from;
+    lines.push(`${r.from} ${r.to} 301`);
+    if (noSlash !== r.from) {
+      lines.push(`${noSlash} ${r.to} 301`);
+    }
+    if (!seenVercel.has(r.from)) {
+      seenVercel.add(r.from);
+      vercelRedirects.push({
+        source: r.from,
+        destination: r.to,
+        permanent: true
+      });
+    }
+  }
+}
+
 // Write public/_redirects
 fs.writeFileSync(path.resolve('public/_redirects'), lines.join('\n') + '\n', 'utf-8');
 console.log(`✓ public/_redirects written with ${lines.length} rules`);

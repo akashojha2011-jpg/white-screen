@@ -2,6 +2,7 @@
 import type { LanguageCode } from '../i18n/config';
 import { getRelativePath } from '../i18n/slugs';
 import { getUI } from '../i18n/ui';
+import { getExtraUI } from '../i18n/extraUi';
 
 export interface RelatedItem {
   id: string;
@@ -18,6 +19,7 @@ export interface Props {
 
 const { lang, title, items = [] } = Astro.props;
 const ui = getUI(lang);
+const extraUi = getExtraUI(lang);
 const blockTitle = title || ui.sections.relatedToolsTitle;
 ---
 
@@ -32,7 +34,7 @@ const blockTitle = title || ui.sections.relatedToolsTitle;
       try {
         href = getRelativePath(item.id, lang);
       } catch {
-        href = `/${item.id}/`;
+        href = lang === 'en' ? '/' : `/${lang}/`;
       }
       return (
         <a
@@ -55,7 +57,7 @@ const blockTitle = title || ui.sections.relatedToolsTitle;
             </p>
           )}
           <div class="mt-3 flex items-center gap-1 text-xs font-semibold text-indigo-600 dark:text-indigo-400">
-            <span>Explore</span>
+            <span>{extraUi.explore}</span>
             <svg class="w-3.5 h-3.5 transform group-hover:translate-x-1 transition-transform" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
               <line x1="5" y1="12" x2="19" y2="12"></line>
               <polyline points="12 5 19 12 12 19"></polyline>

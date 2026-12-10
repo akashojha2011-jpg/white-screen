@@ -11,6 +11,8 @@ export interface Props {
   lang: LanguageCode;
   title: string;
   description: string;
+  showAds?: boolean;
+  noindex?: boolean;
   articleMeta?: {
     author: string;
     datePublished: string;
@@ -18,7 +20,7 @@ export interface Props {
   };
 }
 
-const { pageId, lang, title, description, articleMeta } = Astro.props;
+const { pageId, lang, title, description, showAds = true, noindex = false, articleMeta } = Astro.props;
 
 const langInfo = PUBLISHED_LANGUAGES[lang] || { code: 'en', name: 'English', dir: 'ltr' };
 const dir = langInfo.dir || 'ltr';
@@ -98,12 +100,14 @@ const articleSchema = articleMeta ? {
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 
 
-    <!-- Google AdSense -->
-    <script
-      async
-      src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6119304743747461"
-      crossorigin="anonymous"
-    ></script>
+    {showAds && (
+      <!-- Google AdSense -->
+      <script
+        async
+        src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6119304743747461"
+        crossorigin="anonymous"
+      ></script>
+    )}
 
     <!-- Google Site Verification -->
     <meta name="google-site-verification" content="2gYfGiGRKay3TntzCfA_S6Mm0XkDL2clB03D5UU_NwM" />
@@ -111,7 +115,7 @@ const articleSchema = articleMeta ? {
     <!-- Title and Meta Description -->
     <title>{title}</title>
     <meta name="description" content={description} />
-    <meta name="robots" content="index, follow" />
+    <meta name="robots" content={noindex ? "noindex, follow" : "index, follow"} />
 
     <!-- Absolute Self-Referencing Canonical URL -->
     <link rel="canonical" href={canonicalUrl} />

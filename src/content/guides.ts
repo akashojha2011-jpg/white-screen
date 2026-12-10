@@ -1,3 +1,4 @@
+import { GUIDES_7_20_PATCH } from './guides_7_20_patch';
 import { GUIDES_AR } from './guides_ar';
 import { GUIDES_RU } from './guides_ru';
 import { GUIDES_JA } from './guides_ja';
@@ -5567,10 +5568,16 @@ export function getGuideById(id: string): GuideDefinition | undefined {
     ...item,
     content: {
       ...item.content,
-      it: GUIDES_IT[id] || (item.content as any).it,
-      nl: GUIDES_NL[id] || (item.content as any).nl,
-      pl: GUIDES_PL[id] || (item.content as any).pl,
-      tr: GUIDES_TR[id] || (item.content as any).tr,
+      en: GUIDES_7_20_PATCH.en?.[id] || (item.content as any).en,
+      es: GUIDES_7_20_PATCH.es?.[id] || (item.content as any).es,
+      fr: GUIDES_7_20_PATCH.fr?.[id] || (item.content as any).fr,
+      de: GUIDES_7_20_PATCH.de?.[id] || (item.content as any).de,
+      pt: GUIDES_7_20_PATCH.pt?.[id] || (item.content as any).pt,
+      id: GUIDES_7_20_PATCH.id?.[id] || (item.content as any).id,
+      it: GUIDES_7_20_PATCH.it?.[id] || GUIDES_IT[id] || (item.content as any).it,
+      nl: GUIDES_7_20_PATCH.nl?.[id] || GUIDES_NL[id] || (item.content as any).nl,
+      pl: GUIDES_7_20_PATCH.pl?.[id] || GUIDES_PL[id] || (item.content as any).pl,
+      tr: GUIDES_7_20_PATCH.tr?.[id] || GUIDES_TR[id] || (item.content as any).tr,
       ja: GUIDES_JA[id] || (item.content as any).ja,
       ko: GUIDES_KO[id] || (item.content as any).ko,
       ru: GUIDES_RU[id] || (item.content as any).ru,

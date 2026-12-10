@@ -227,7 +227,7 @@ function buildWallpaper(
         features: [
           { title: "Multiple Formats Available", desc: "Export in lossless PNG (uncompressed), modern WEBP (high efficiency), or universal standard JPEG." },
           { title: "Pixel-Perfect Sharpness", desc: `Rendered specifically for ${resLabel} displays to eliminate blurry upscaling or pixel distortion.` },
-          { title: "Zero Ads or Paywalls", desc: "100% free downloads without accounts, cookies, or software installation." },
+          { title: "100% Free & No Paywalls", desc: "Free downloads without accounts, subscriptions, or software installation." },
           { title: "All Device Ratios Included", desc: "Optimized for 16:9 desktop monitors, 9:16 mobile phone lockscreens, and 1:1 square displays." },
         ],
         faqs: [
@@ -287,7 +287,7 @@ function buildWallpaper(
         features: [
           { title: "PNG, WEBP und JPG zur Wahl", desc: "Verlustfreies PNG für höchste Reinheit oder platzsparendes WEBP." },
           { title: `Präzise Schärfe für ${resLabel}`, desc: "Exakt auf moderne Monitore abgestimmt ohne unscharfe Interpolation." },
-          { title: "100% Kostenlos & Ohne Anmeldung", desc: "Direkter Download ohne Wartezeiten oder Werbebanner." },
+          { title: "100% Kostenlos & Ohne Anmeldung", desc: "Direkter Download ohne Wartezeiten, Kontopflicht oder Wasserzeichen." },
           { title: "Passende Formate für PC & Handy", desc: "Optimiert für Breitbildmonitore (16:9) und Smartphones (9:16)." },
         ],
         faqs: [
@@ -347,7 +347,7 @@ function buildWallpaper(
         features: [
           { title: "Formati Multipli Disponibili", desc: "Esporta in PNG lossless (non compresso), WEBP moderno o JPEG universale." },
           { title: `Nitidezza Perfetta per Display ${resLabel}`, desc: "Calcolato su misura per evitare scalature sfocate o distorsioni visive." },
-          { title: "Zero Pubblicità o Limiti", desc: "Download gratuiti al 100% senza account, registrazioni o software." },
+          { title: "100% Gratuito Senza Registrazione", desc: "Download gratuiti al 100% senza account, abbonamenti o software." },
           { title: "Tutte le Risoluzioni Supportate", desc: "Ottimizzato per monitor 16:9, schermi smartphone 9:16 e formati quadrati." },
         ],
         faqs: [
@@ -407,7 +407,7 @@ function buildWallpaper(
         features: [
           { title: "Çoklu Dosya Formatı", desc: "Kayıpsız PNG, modern WEBP veya standart JPEG formatlarında kaydedin." },
           { title: `${resLabel} İçin Piksel Hassasiyeti`, desc: "Bulanık ölçeklendirmeyi önlemek için modern panellere tam uyumlu üretilir." },
-          { title: "Ücretsiz ve Reklamsız", desc: "Kayıt olmadan veya yazılım yüklemeden %100 ücretsiz indirin." },
+          { title: "Ücretsiz ve Kayıtsız İndirme", desc: "Hesap açmadan veya yazılım yüklemeden %100 ücretsiz indirin." },
           { title: "Tüm En-Boy Oranları Desteklenir", desc: "16:9 masaüstü, 9:16 akıllı telefon kilit ekranı ve kare profil ölçüleri mevcuttur." },
         ],
         faqs: [
@@ -467,7 +467,7 @@ function buildWallpaper(
         features: [
           { title: "3 формата файлов на выбор", desc: "Максимальное качество в PNG без сжатия, легкий современный формат WEBP или универсальный JPEG." },
           { title: `Оптимальная четкость для ${resLabel}`, desc: "Изображение создается строго под физические пиксели современных дисплеев без размытия." },
-          { title: "100% бесплатно и без регистрации", desc: "Никаких платных подписок, рекламы или необходимости регистрироваться — сохраняйте в один клик." },
+          { title: "100% бесплатно и без регистрации", desc: "Никаких платных подписок, водяных знаков или регистрации — сохраняйте в один клик." },
           { title: "Для настольных ПК и смартфонов", desc: "Широкоформатные мониторы 16:9, вертикальные экраны телефонов 9:16 и квадратные форматы." },
         ],
         faqs: [

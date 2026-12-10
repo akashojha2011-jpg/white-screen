@@ -1,6 +1,7 @@
 ---
 import { PUBLISHED_LANGUAGES, type LanguageCode } from '../i18n/config';
 import { getUI } from '../i18n/ui';
+import { getExtraUI } from '../i18n/extraUi';
 import { getRelativePath } from '../i18n/slugs';
 
 export interface Props {
@@ -10,16 +11,25 @@ export interface Props {
 
 const { lang, pageId = 'home' } = Astro.props;
 const ui = getUI(lang);
+const extraUi = getExtraUI(lang);
 
 // Home path
 const homeHref = lang === 'en' ? '/' : `/${lang}/`;
 
-// Category links localized
-const colorsHref = getRelativePath('blue-screen', lang);
-const toolsHref = getRelativePath('dead-pixel-test', lang);
-const wallpapersHref = getRelativePath('white-wallpaper', lang);
-const themesHref = getRelativePath('gradient-background', lang);
-const guidesHref = getRelativePath('how-to-clean-laptop-screen-safely', lang);
+// Hub category links (localized)
+const colorsHref = getRelativePath('colors', lang);
+const toolsHref = getRelativePath('tools', lang);
+const wallpapersHref = getRelativePath('wallpapers', lang);
+const themesHref = getRelativePath('themes', lang);
+const guidesHref = getRelativePath('guides', lang);
+
+const navItems = [
+  { href: colorsHref, label: ui.nav.colors },
+  { href: toolsHref, label: ui.nav.tools },
+  { href: wallpapersHref, label: ui.nav.wallpapers },
+  { href: themesHref, label: ui.nav.themes },
+  { href: guidesHref, label: ui.nav.guides },
+];
 
 // Translations for current page across all languages
 const languageLinks = Object.entries(PUBLISHED_LANGUAGES).map(([code, info]) => {
@@ -51,25 +61,15 @@ const languageLinks = Object.entries(PUBLISHED_LANGUAGES).map(([code, info]) => 
     </a>
 
     <!-- Desktop Navigation Links -->
-    <nav class="hidden md:flex items-center gap-1 text-sm font-medium text-slate-600 dark:text-slate-300">
-      <a href={colorsHref} class="px-3 py-1.5 rounded-lg hover:text-slate-900 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">
-        {ui.nav.colors}
-      </a>
-      <a href={toolsHref} class="px-3 py-1.5 rounded-lg hover:text-slate-900 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">
-        {ui.nav.tools}
-      </a>
-      <a href={wallpapersHref} class="px-3 py-1.5 rounded-lg hover:text-slate-900 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">
-        {ui.nav.wallpapers}
-      </a>
-      <a href={themesHref} class="px-3 py-1.5 rounded-lg hover:text-slate-900 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">
-        {ui.nav.themes}
-      </a>
-      <a href={guidesHref} class="px-3 py-1.5 rounded-lg hover:text-slate-900 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">
-        {ui.nav.guides}
-      </a>
+    <nav class="hidden md:flex items-center gap-1 text-sm font-medium text-slate-600 dark:text-slate-300" aria-label="Primary Navigation">
+      {navItems.map((item) => (
+        <a href={item.href} class="px-3 py-1.5 rounded-lg hover:text-slate-900 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors">
+          {item.label}
+        </a>
+      ))}
     </nav>
 
-    <!-- Header Actions (Language Switcher & Dark Mode) -->
+    <!-- Header Actions (Language Switcher, Dark Mode & Mobile Menu) -->
     <div class="flex items-center gap-2">
       <!-- Accessible Native Language Switcher Dropdown (Pure HTML <details> for 0 JS support) -->
       <details class="relative language-dropdown group">
@@ -84,7 +84,7 @@ const languageLinks = Object.entries(PUBLISHED_LANGUAGES).map(([code, info]) => 
             <polyline points="6 9 12 15 18 9"></polyline>
           </svg>
         </summary>
-        <div class="absolute right-0 mt-2 w-48 bg-white dark:bg-slate-900 rounded-xl shadow-xl border border-slate-200 dark:border-slate-800 py-1.5 z-50 animate-in fade-in zoom-in-95 duration-100">
+        <div class="absolute right-0 mt-2 w-48 max-h-80 overflow-y-auto bg-white dark:bg-slate-900 rounded-xl shadow-xl border border-slate-200 dark:border-slate-800 py-1.5 z-50 animate-in fade-in zoom-in-95 duration-100">
           {languageLinks.map((item) => (
             <a
               href={item.href}
@@ -129,14 +129,38 @@ const languageLinks = Object.entries(PUBLISHED_LANGUAGES).map(([code, info]) => 
           <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
         </svg>
       </button>
+
+      <!-- Mobile Navigation Drawer (Accessible <details> fallback for 0-JS + instant mobile nav) -->
+      <details class="relative md:hidden mobile-nav-dropdown">
+        <summary
+          class="list-none p-2 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-slate-700 dark:text-slate-200 cursor-pointer hover:bg-slate-100 dark:hover:bg-slate-700 focus:outline-hidden focus:ring-2 focus:ring-indigo-500"
+          aria-label={extraUi.openMenu}
+        >
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </summary>
+        <nav class="absolute right-0 mt-2 w-56 bg-white dark:bg-slate-900 rounded-xl shadow-xl border border-slate-200 dark:border-slate-800 py-2 z-50" aria-label="Mobile Navigation">
+          <a href={homeHref} class="block px-4 py-2 text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">
+            {ui.nav.home}
+          </a>
+          {navItems.map((item) => (
+            <a href={item.href} class="block px-4 py-2 text-sm font-medium text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">
+              {item.label}
+            </a>
+          ))}
+        </nav>
+      </details>
     </div>
   </div>
 </header>
 
 <script>
-  // Close details dropdown when clicking outside
+  // Close details dropdowns when clicking outside
   document.addEventListener('click', (e) => {
-    const dropdowns = document.querySelectorAll('details.language-dropdown');
+    const dropdowns = document.querySelectorAll('details.language-dropdown, details.mobile-nav-dropdown');
     dropdowns.forEach((dd) => {
       if (!dd.contains(e.target as Node)) {
         dd.removeAttribute('open');

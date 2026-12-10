@@ -160,7 +160,7 @@ export const UI_TRANSLATIONS: Record<LanguageCode, UIDictionary> = {
       step3Desc: "Use the pure illumination to inspect monitor dust, spot dead pixels, or soften webcam lighting.",
     },
     footer: {
-      description: "TheWhiteScreen.org is an open-access, zero-ad screen utility providing pure color canvases, display calibration tools, and high-resolution wallpaper downloads.",
+      description: "TheWhiteScreen.org is a free, open-access screen utility providing pure color canvases, display calibration tools, technical guides, and high-resolution wallpaper downloads.",
       toolsColumn: "Display Tools",
       colorsColumn: "Screen Colors",
       resourcesColumn: "Guides & Themes",
@@ -247,7 +247,7 @@ export const UI_TRANSLATIONS: Record<LanguageCode, UIDictionary> = {
       step3Desc: "Usa la luz uniforme para limpiar el monitor, detectar píxeles muertos o iluminar tus videollamadas.",
     },
     footer: {
-      description: "TheWhiteScreen.org es una herramienta web gratuita sin publicidad que proporciona fondos de pantalla pura, utilidades de calibración y descargas en alta definición.",
+      description: "TheWhiteScreen.org es una herramienta web gratuita que proporciona fondos de pantalla pura, utilidades de calibración, guías técnicas y descargas en alta definición.",
       toolsColumn: "Herramientas de Monitor",
       colorsColumn: "Colores de Pantalla",
       resourcesColumn: "Guías y Temas",
@@ -334,7 +334,7 @@ export const UI_TRANSLATIONS: Record<LanguageCode, UIDictionary> = {
       step3Desc: "Utilisez la lumière uniforme pour nettoyer votre moniteur, détecter les pixels morts ou éclairer vos visios.",
     },
     footer: {
-      description: "TheWhiteScreen.org est un utilitaire d'affichage en ligne gratuit et sans publicité, fournissant des fonds unis, des tests d'écran et des téléchargements d'images haute résolution.",
+      description: "TheWhiteScreen.org est un utilitaire d'affichage en ligne gratuit fournissant des fonds unis, des tests d'écran, des guides techniques et des téléchargements d'images haute résolution.",
       toolsColumn: "Outils Moniteur",
       colorsColumn: "Couleurs d'Écran",
       resourcesColumn: "Guides & Thèmes",
@@ -421,7 +421,7 @@ export const UI_TRANSLATIONS: Record<LanguageCode, UIDictionary> = {
       step3Desc: "Nutzen Sie das gleichmäßige Licht zum Entfernen von Staub, Finden defekter Pixel oder als Videolicht.",
     },
     footer: {
-      description: "TheWhiteScreen.org ist ein kostenloses, werbefreies Display-Werkzeug mit einfarbigen Bildschirmen, Monitor-Tests und hochauflösenden Wallpaper-Downloads.",
+      description: "TheWhiteScreen.org ist ein kostenloses Display-Werkzeug mit einfarbigen Bildschirmen, Monitor-Tests, technischen Ratgebern und hochauflösenden Wallpaper-Downloads.",
       toolsColumn: "Display-Werkzeuge",
       colorsColumn: "Bildschirmfarben",
       resourcesColumn: "Ratgeber & Themen",
@@ -508,7 +508,7 @@ export const UI_TRANSLATIONS: Record<LanguageCode, UIDictionary> = {
       step3Desc: "Use a luz pura para limpar o monitor, encontrar pixels mortos ou iluminar videoconferências.",
     },
     footer: {
-      description: "TheWhiteScreen.org é uma ferramenta online gratuita e sem anúncios que oferece fundos de tela pura, calibradores de display e papéis de parede em alta definição.",
+      description: "TheWhiteScreen.org é uma ferramenta online gratuita que oferece fundos de tela pura, calibradores de display, guias técnicos e papéis de parede em alta definição.",
       toolsColumn: "Ferramentas de Monitor",
       colorsColumn: "Cores de Tela",
       resourcesColumn: "Guias & Temas",
@@ -595,7 +595,7 @@ export const UI_TRANSLATIONS: Record<LanguageCode, UIDictionary> = {
       step3Desc: "Gunakan cahaya seragam untuk membersihkan monitor, mencari piksel mati, atau menerangi wajah saat video call.",
     },
     footer: {
-      description: "TheWhiteScreen.org adalah alat layar online gratis tanpa iklan yang menyediakan kanvas warna polos, kalibrasi layar, dan unduhan wallpaper resolusi tinggi.",
+      description: "TheWhiteScreen.org adalah alat layar online gratis yang menyediakan kanvas warna polos, kalibrasi layar, panduan teknis, dan unduhan wallpaper resolusi tinggi.",
       toolsColumn: "Alat Layar",
       colorsColumn: "Pilihan Warna",
       resourcesColumn: "Panduan & Tema",

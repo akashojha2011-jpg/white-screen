@@ -73,7 +73,7 @@ export const TOOLS_TR: Record<string, LocalizedToolContent & { name: string }> =
       },
       {
         "title": "Yazılım Yükleme Gerektirmez",
-        "desc": "Doğrudan web tarayıcınızdan güvenli ve reklamsız erişim."
+        "desc": "Doğrudan web tarayıcınızdan güvenli ve kayıtsız erişim."
       },
       {
         "title": "Parlama Önleyici Kaplamayı Korur",

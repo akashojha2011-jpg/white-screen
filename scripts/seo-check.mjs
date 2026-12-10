@@ -120,8 +120,10 @@ for (const filePath of htmlFiles) {
   }
 
   // 4. Meta Description Check
-  const metaDescMatch = content.match(/<meta\s+[^>]*name=["']description["'][^>]*content=["']([^"']*)["']/i) ||
-                        content.match(/<meta\s+[^>]*content=["']([^"']*)["'][^>]*name=["']description["']/i);
+  const metaDescMatch = content.match(/<meta\s+[^>]*name=["']description["'][^>]*content="([^"]*)"/i) ||
+                        content.match(/<meta\s+[^>]*name=["']description["'][^>]*content='([^']*)'/i) ||
+                        content.match(/<meta\s+[^>]*content="([^"]*)"[^>]*name=["']description["']/i) ||
+                        content.match(/<meta\s+[^>]*content='([^']*)'[^>]*name=["']description["']/i);
   if (!metaDescMatch || !metaDescMatch[1].trim()) {
     errors.push(`[Meta Description Missing] ${relativePath}: No meta description found.`);
   } else {

@@ -851,6 +851,2521 @@
       "source": "/ar/license/",
       "destination": "/ar/al-tarkhees/",
       "permanent": true
+    },
+    {
+      "source": "/es/pantalla-blanca/",
+      "destination": "/es/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/ecran-blanc/",
+      "destination": "/fr/",
+      "permanent": true
+    },
+    {
+      "source": "/de/weisser-bildschirm/",
+      "destination": "/de/",
+      "permanent": true
+    },
+    {
+      "source": "/pt/tela-branca/",
+      "destination": "/pt/",
+      "permanent": true
+    },
+    {
+      "source": "/id/layar-putih/",
+      "destination": "/id/",
+      "permanent": true
+    },
+    {
+      "source": "/it/schermo-bianco/",
+      "destination": "/it/",
+      "permanent": true
+    },
+    {
+      "source": "/nl/wit-scherm/",
+      "destination": "/nl/",
+      "permanent": true
+    },
+    {
+      "source": "/pl/bialy-ekran/",
+      "destination": "/pl/",
+      "permanent": true
+    },
+    {
+      "source": "/tr/beyaz-ekran/",
+      "destination": "/tr/",
+      "permanent": true
+    },
+    {
+      "source": "/ja/shiroi-gamen/",
+      "destination": "/ja/",
+      "permanent": true
+    },
+    {
+      "source": "/ko/hayan-hwamyeon/",
+      "destination": "/ko/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/belyj-ekran/",
+      "destination": "/ru/",
+      "permanent": true
+    },
+    {
+      "source": "/ar/shasha-bayda/",
+      "destination": "/ar/",
+      "permanent": true
+    },
+    {
+      "source": "/gold-screen/",
+      "destination": "/color-picker-fullscreen/",
+      "permanent": true
+    },
+    {
+      "source": "/es/pantalla-dorada/",
+      "destination": "/es/selector-color-pantalla-completa/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/ecran-dore/",
+      "destination": "/fr/selecteur-couleur-plein-ecran/",
+      "permanent": true
+    },
+    {
+      "source": "/de/goldener-bildschirm/",
+      "destination": "/de/vollbild-farbwaehler/",
+      "permanent": true
+    },
+    {
+      "source": "/pt/tela-dourada/",
+      "destination": "/pt/seletor-cor-tela-cheia/",
+      "permanent": true
+    },
+    {
+      "source": "/id/layar-emas/",
+      "destination": "/id/pemilih-warna-layar-penuh/",
+      "permanent": true
+    },
+    {
+      "source": "/it/schermo-oro/",
+      "destination": "/it/selettore-colore-schermo-intero/",
+      "permanent": true
+    },
+    {
+      "source": "/nl/gouden-scherm/",
+      "destination": "/nl/kleurkiezer-volledig-scherm/",
+      "permanent": true
+    },
+    {
+      "source": "/pl/zloty-ekran/",
+      "destination": "/pl/pelnoekranowy-wybor-koloru/",
+      "permanent": true
+    },
+    {
+      "source": "/tr/altin-ekran/",
+      "destination": "/tr/tam-ekran-renk-secici/",
+      "permanent": true
+    },
+    {
+      "source": "/ja/gorudo-gamen/",
+      "destination": "/ja/zen-gamen-kara-pikka/",
+      "permanent": true
+    },
+    {
+      "source": "/ko/goldeu-hwamyeon/",
+      "destination": "/ko/jeonche-hwamyeon-saeksang-seontaekgi/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/zolotoj-ekran/",
+      "destination": "/ru/polnoekrannyj-vybor-cveta/",
+      "permanent": true
+    },
+    {
+      "source": "/ar/shasha-dhahabiyya/",
+      "destination": "/ar/adāt-ikhtiyar-al-lawn-bi-kamil-al-shasha/",
+      "permanent": true
+    },
+    {
+      "source": "/light-blue-screen/",
+      "destination": "/color-picker-fullscreen/",
+      "permanent": true
+    },
+    {
+      "source": "/es/pantalla-azul-claro/",
+      "destination": "/es/selector-color-pantalla-completa/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/ecran-bleu-clair/",
+      "destination": "/fr/selecteur-couleur-plein-ecran/",
+      "permanent": true
+    },
+    {
+      "source": "/de/hellblauer-bildschirm/",
+      "destination": "/de/vollbild-farbwaehler/",
+      "permanent": true
+    },
+    {
+      "source": "/pt/tela-azul-claro/",
+      "destination": "/pt/seletor-cor-tela-cheia/",
+      "permanent": true
+    },
+    {
+      "source": "/id/layar-biru-muda/",
+      "destination": "/id/pemilih-warna-layar-penuh/",
+      "permanent": true
+    },
+    {
+      "source": "/it/schermo-azzurro/",
+      "destination": "/it/selettore-colore-schermo-intero/",
+      "permanent": true
+    },
+    {
+      "source": "/nl/lichtblauw-scherm/",
+      "destination": "/nl/kleurkiezer-volledig-scherm/",
+      "permanent": true
+    },
+    {
+      "source": "/pl/jasnoniebieski-ekran/",
+      "destination": "/pl/pelnoekranowy-wybor-koloru/",
+      "permanent": true
+    },
+    {
+      "source": "/tr/acik-mavi-ekran/",
+      "destination": "/tr/tam-ekran-renk-secici/",
+      "permanent": true
+    },
+    {
+      "source": "/ja/mizuiro-gamen/",
+      "destination": "/ja/zen-gamen-kara-pikka/",
+      "permanent": true
+    },
+    {
+      "source": "/ko/haneul-hwamyeon/",
+      "destination": "/ko/jeonche-hwamyeon-saeksang-seontaekgi/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/goluboj-ekran/",
+      "destination": "/ru/polnoekrannyj-vybor-cveta/",
+      "permanent": true
+    },
+    {
+      "source": "/ar/shasha-samawiyya/",
+      "destination": "/ar/adāt-ikhtiyar-al-lawn-bi-kamil-al-shasha/",
+      "permanent": true
+    },
+    {
+      "source": "/brown-screen/",
+      "destination": "/color-picker-fullscreen/",
+      "permanent": true
+    },
+    {
+      "source": "/es/pantalla-marron/",
+      "destination": "/es/selector-color-pantalla-completa/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/ecran-marron/",
+      "destination": "/fr/selecteur-couleur-plein-ecran/",
+      "permanent": true
+    },
+    {
+      "source": "/de/brauner-bildschirm/",
+      "destination": "/de/vollbild-farbwaehler/",
+      "permanent": true
+    },
+    {
+      "source": "/pt/tela-marrom/",
+      "destination": "/pt/seletor-cor-tela-cheia/",
+      "permanent": true
+    },
+    {
+      "source": "/id/layar-cokelat/",
+      "destination": "/id/pemilih-warna-layar-penuh/",
+      "permanent": true
+    },
+    {
+      "source": "/it/schermo-marrone/",
+      "destination": "/it/selettore-colore-schermo-intero/",
+      "permanent": true
+    },
+    {
+      "source": "/nl/bruin-scherm/",
+      "destination": "/nl/kleurkiezer-volledig-scherm/",
+      "permanent": true
+    },
+    {
+      "source": "/pl/brazowy-ekran/",
+      "destination": "/pl/pelnoekranowy-wybor-koloru/",
+      "permanent": true
+    },
+    {
+      "source": "/tr/kahverengi-ekran/",
+      "destination": "/tr/tam-ekran-renk-secici/",
+      "permanent": true
+    },
+    {
+      "source": "/ja/chairo-gamen/",
+      "destination": "/ja/zen-gamen-kara-pikka/",
+      "permanent": true
+    },
+    {
+      "source": "/ko/galsaek-hwamyeon/",
+      "destination": "/ko/jeonche-hwamyeon-saeksang-seontaekgi/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/korichnevyj-ekran/",
+      "destination": "/ru/polnoekrannyj-vybor-cveta/",
+      "permanent": true
+    },
+    {
+      "source": "/ar/shasha-bunniyya/",
+      "destination": "/ar/adāt-ikhtiyar-al-lawn-bi-kamil-al-shasha/",
+      "permanent": true
+    },
+    {
+      "source": "/neon-screen/",
+      "destination": "/color-picker-fullscreen/",
+      "permanent": true
+    },
+    {
+      "source": "/es/pantalla-neon/",
+      "destination": "/es/selector-color-pantalla-completa/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/ecran-neon/",
+      "destination": "/fr/selecteur-couleur-plein-ecran/",
+      "permanent": true
+    },
+    {
+      "source": "/de/neon-bildschirm/",
+      "destination": "/de/vollbild-farbwaehler/",
+      "permanent": true
+    },
+    {
+      "source": "/pt/tela-neon/",
+      "destination": "/pt/seletor-cor-tela-cheia/",
+      "permanent": true
+    },
+    {
+      "source": "/id/layar-neon/",
+      "destination": "/id/pemilih-warna-layar-penuh/",
+      "permanent": true
+    },
+    {
+      "source": "/it/schermo-neon/",
+      "destination": "/it/selettore-colore-schermo-intero/",
+      "permanent": true
+    },
+    {
+      "source": "/nl/neon-scherm/",
+      "destination": "/nl/kleurkiezer-volledig-scherm/",
+      "permanent": true
+    },
+    {
+      "source": "/pl/neonowy-ekran/",
+      "destination": "/pl/pelnoekranowy-wybor-koloru/",
+      "permanent": true
+    },
+    {
+      "source": "/tr/neon-ekran/",
+      "destination": "/tr/tam-ekran-renk-secici/",
+      "permanent": true
+    },
+    {
+      "source": "/ja/neon-gamen/",
+      "destination": "/ja/zen-gamen-kara-pikka/",
+      "permanent": true
+    },
+    {
+      "source": "/ko/neon-hwamyeon/",
+      "destination": "/ko/jeonche-hwamyeon-saeksang-seontaekgi/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/neonovyj-ekran/",
+      "destination": "/ru/polnoekrannyj-vybor-cveta/",
+      "permanent": true
+    },
+    {
+      "source": "/ar/shasha-niyun/",
+      "destination": "/ar/adāt-ikhtiyar-al-lawn-bi-kamil-al-shasha/",
+      "permanent": true
+    },
+    {
+      "source": "/olive-screen/",
+      "destination": "/color-picker-fullscreen/",
+      "permanent": true
+    },
+    {
+      "source": "/es/pantalla-oliva/",
+      "destination": "/es/selector-color-pantalla-completa/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/ecran-olive/",
+      "destination": "/fr/selecteur-couleur-plein-ecran/",
+      "permanent": true
+    },
+    {
+      "source": "/de/olivgruener-bildschirm/",
+      "destination": "/de/vollbild-farbwaehler/",
+      "permanent": true
+    },
+    {
+      "source": "/pt/tela-oliva/",
+      "destination": "/pt/seletor-cor-tela-cheia/",
+      "permanent": true
+    },
+    {
+      "source": "/id/layar-zaitun/",
+      "destination": "/id/pemilih-warna-layar-penuh/",
+      "permanent": true
+    },
+    {
+      "source": "/it/schermo-oliva/",
+      "destination": "/it/selettore-colore-schermo-intero/",
+      "permanent": true
+    },
+    {
+      "source": "/nl/olijfgroen-scherm/",
+      "destination": "/nl/kleurkiezer-volledig-scherm/",
+      "permanent": true
+    },
+    {
+      "source": "/pl/oliwkowy-ekran/",
+      "destination": "/pl/pelnoekranowy-wybor-koloru/",
+      "permanent": true
+    },
+    {
+      "source": "/tr/zeytin-yesili-ekran/",
+      "destination": "/tr/tam-ekran-renk-secici/",
+      "permanent": true
+    },
+    {
+      "source": "/ja/oribu-gamen/",
+      "destination": "/ja/zen-gamen-kara-pikka/",
+      "permanent": true
+    },
+    {
+      "source": "/ko/ollibeu-hwamyeon/",
+      "destination": "/ko/jeonche-hwamyeon-saeksang-seontaekgi/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/olivkovyj-ekran/",
+      "destination": "/ru/polnoekrannyj-vybor-cveta/",
+      "permanent": true
+    },
+    {
+      "source": "/ar/shasha-zaytouniyya/",
+      "destination": "/ar/adāt-ikhtiyar-al-lawn-bi-kamil-al-shasha/",
+      "permanent": true
+    },
+    {
+      "source": "/coral-screen/",
+      "destination": "/color-picker-fullscreen/",
+      "permanent": true
+    },
+    {
+      "source": "/es/pantalla-coral/",
+      "destination": "/es/selector-color-pantalla-completa/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/ecran-corail/",
+      "destination": "/fr/selecteur-couleur-plein-ecran/",
+      "permanent": true
+    },
+    {
+      "source": "/de/korallen-bildschirm/",
+      "destination": "/de/vollbild-farbwaehler/",
+      "permanent": true
+    },
+    {
+      "source": "/pt/tela-coral/",
+      "destination": "/pt/seletor-cor-tela-cheia/",
+      "permanent": true
+    },
+    {
+      "source": "/id/layar-koral/",
+      "destination": "/id/pemilih-warna-layar-penuh/",
+      "permanent": true
+    },
+    {
+      "source": "/it/schermo-corallo/",
+      "destination": "/it/selettore-colore-schermo-intero/",
+      "permanent": true
+    },
+    {
+      "source": "/nl/koraal-scherm/",
+      "destination": "/nl/kleurkiezer-volledig-scherm/",
+      "permanent": true
+    },
+    {
+      "source": "/pl/koralowy-ekran/",
+      "destination": "/pl/pelnoekranowy-wybor-koloru/",
+      "permanent": true
+    },
+    {
+      "source": "/tr/mercan-ekran/",
+      "destination": "/tr/tam-ekran-renk-secici/",
+      "permanent": true
+    },
+    {
+      "source": "/ja/koraru-gamen/",
+      "destination": "/ja/zen-gamen-kara-pikka/",
+      "permanent": true
+    },
+    {
+      "source": "/ko/korall-hwamyeon/",
+      "destination": "/ko/jeonche-hwamyeon-saeksang-seontaekgi/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/korallovyj-ekran/",
+      "destination": "/ru/polnoekrannyj-vybor-cveta/",
+      "permanent": true
+    },
+    {
+      "source": "/ar/shasha-marjaniyya/",
+      "destination": "/ar/adāt-ikhtiyar-al-lawn-bi-kamil-al-shasha/",
+      "permanent": true
+    },
+    {
+      "source": "/navy-screen/",
+      "destination": "/color-picker-fullscreen/",
+      "permanent": true
+    },
+    {
+      "source": "/es/pantalla-azul-marino/",
+      "destination": "/es/selector-color-pantalla-completa/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/ecran-bleu-marine/",
+      "destination": "/fr/selecteur-couleur-plein-ecran/",
+      "permanent": true
+    },
+    {
+      "source": "/de/marineblauer-bildschirm/",
+      "destination": "/de/vollbild-farbwaehler/",
+      "permanent": true
+    },
+    {
+      "source": "/pt/tela-azul-marinho/",
+      "destination": "/pt/seletor-cor-tela-cheia/",
+      "permanent": true
+    },
+    {
+      "source": "/id/layar-biru-tua/",
+      "destination": "/id/pemilih-warna-layar-penuh/",
+      "permanent": true
+    },
+    {
+      "source": "/it/schermo-blu-notte/",
+      "destination": "/it/selettore-colore-schermo-intero/",
+      "permanent": true
+    },
+    {
+      "source": "/nl/marineblauw-scherm/",
+      "destination": "/nl/kleurkiezer-volledig-scherm/",
+      "permanent": true
+    },
+    {
+      "source": "/pl/granatowy-ekran/",
+      "destination": "/pl/pelnoekranowy-wybor-koloru/",
+      "permanent": true
+    },
+    {
+      "source": "/tr/lacivert-ekran/",
+      "destination": "/tr/tam-ekran-renk-secici/",
+      "permanent": true
+    },
+    {
+      "source": "/ja/neibi-gamen/",
+      "destination": "/ja/zen-gamen-kara-pikka/",
+      "permanent": true
+    },
+    {
+      "source": "/ko/neibi-hwamyeon/",
+      "destination": "/ko/jeonche-hwamyeon-saeksang-seontaekgi/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/temno-sinij-ekran/",
+      "destination": "/ru/polnoekrannyj-vybor-cveta/",
+      "permanent": true
+    },
+    {
+      "source": "/ar/shasha-zarqa-dakina/",
+      "destination": "/ar/adāt-ikhtiyar-al-lawn-bi-kamil-al-shasha/",
+      "permanent": true
+    },
+    {
+      "source": "/mint-screen/",
+      "destination": "/color-picker-fullscreen/",
+      "permanent": true
+    },
+    {
+      "source": "/es/pantalla-menta/",
+      "destination": "/es/selector-color-pantalla-completa/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/ecran-menthe/",
+      "destination": "/fr/selecteur-couleur-plein-ecran/",
+      "permanent": true
+    },
+    {
+      "source": "/de/minzgruener-bildschirm/",
+      "destination": "/de/vollbild-farbwaehler/",
+      "permanent": true
+    },
+    {
+      "source": "/pt/tela-menta/",
+      "destination": "/pt/seletor-cor-tela-cheia/",
+      "permanent": true
+    },
+    {
+      "source": "/id/layar-mint/",
+      "destination": "/id/pemilih-warna-layar-penuh/",
+      "permanent": true
+    },
+    {
+      "source": "/it/schermo-menta/",
+      "destination": "/it/selettore-colore-schermo-intero/",
+      "permanent": true
+    },
+    {
+      "source": "/nl/muntgroen-scherm/",
+      "destination": "/nl/kleurkiezer-volledig-scherm/",
+      "permanent": true
+    },
+    {
+      "source": "/pl/mietowy-ekran/",
+      "destination": "/pl/pelnoekranowy-wybor-koloru/",
+      "permanent": true
+    },
+    {
+      "source": "/tr/nane-yesili-ekran/",
+      "destination": "/tr/tam-ekran-renk-secici/",
+      "permanent": true
+    },
+    {
+      "source": "/ja/minto-gamen/",
+      "destination": "/ja/zen-gamen-kara-pikka/",
+      "permanent": true
+    },
+    {
+      "source": "/ko/minteu-hwamyeon/",
+      "destination": "/ko/jeonche-hwamyeon-saeksang-seontaekgi/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/myatnyj-ekran/",
+      "destination": "/ru/polnoekrannyj-vybor-cveta/",
+      "permanent": true
+    },
+    {
+      "source": "/ar/shasha-naanaiyya/",
+      "destination": "/ar/adāt-ikhtiyar-al-lawn-bi-kamil-al-shasha/",
+      "permanent": true
+    },
+    {
+      "source": "/aqua-screen/",
+      "destination": "/color-picker-fullscreen/",
+      "permanent": true
+    },
+    {
+      "source": "/es/pantalla-aqua/",
+      "destination": "/es/selector-color-pantalla-completa/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/ecran-aqua/",
+      "destination": "/fr/selecteur-couleur-plein-ecran/",
+      "permanent": true
+    },
+    {
+      "source": "/de/tuerkis-bildschirm/",
+      "destination": "/de/vollbild-farbwaehler/",
+      "permanent": true
+    },
+    {
+      "source": "/pt/tela-aqua/",
+      "destination": "/pt/seletor-cor-tela-cheia/",
+      "permanent": true
+    },
+    {
+      "source": "/id/layar-akuatik/",
+      "destination": "/id/pemilih-warna-layar-penuh/",
+      "permanent": true
+    },
+    {
+      "source": "/it/schermo-acqua/",
+      "destination": "/it/selettore-colore-schermo-intero/",
+      "permanent": true
+    },
+    {
+      "source": "/nl/aqua-scherm/",
+      "destination": "/nl/kleurkiezer-volledig-scherm/",
+      "permanent": true
+    },
+    {
+      "source": "/pl/akwamaryna-ekran/",
+      "destination": "/pl/pelnoekranowy-wybor-koloru/",
+      "permanent": true
+    },
+    {
+      "source": "/tr/su-yesili-ekran/",
+      "destination": "/tr/tam-ekran-renk-secici/",
+      "permanent": true
+    },
+    {
+      "source": "/ja/akua-gamen/",
+      "destination": "/ja/zen-gamen-kara-pikka/",
+      "permanent": true
+    },
+    {
+      "source": "/ko/akua-hwamyeon/",
+      "destination": "/ko/jeonche-hwamyeon-saeksang-seontaekgi/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/akvamarinovyj-ekran/",
+      "destination": "/ru/polnoekrannyj-vybor-cveta/",
+      "permanent": true
+    },
+    {
+      "source": "/ar/shasha-maiyya/",
+      "destination": "/ar/adāt-ikhtiyar-al-lawn-bi-kamil-al-shasha/",
+      "permanent": true
+    },
+    {
+      "source": "/teal-screen/",
+      "destination": "/color-picker-fullscreen/",
+      "permanent": true
+    },
+    {
+      "source": "/es/pantalla-verde-azulado/",
+      "destination": "/es/selector-color-pantalla-completa/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/ecran-sarcelle/",
+      "destination": "/fr/selecteur-couleur-plein-ecran/",
+      "permanent": true
+    },
+    {
+      "source": "/de/teal-bildschirm/",
+      "destination": "/de/vollbild-farbwaehler/",
+      "permanent": true
+    },
+    {
+      "source": "/pt/tela-verde-petroleo/",
+      "destination": "/pt/seletor-cor-tela-cheia/",
+      "permanent": true
+    },
+    {
+      "source": "/id/layar-teal/",
+      "destination": "/id/pemilih-warna-layar-penuh/",
+      "permanent": true
+    },
+    {
+      "source": "/it/schermo-ottanio/",
+      "destination": "/it/selettore-colore-schermo-intero/",
+      "permanent": true
+    },
+    {
+      "source": "/nl/blauwgroen-scherm/",
+      "destination": "/nl/kleurkiezer-volledig-scherm/",
+      "permanent": true
+    },
+    {
+      "source": "/pl/morski-ekran/",
+      "destination": "/pl/pelnoekranowy-wybor-koloru/",
+      "permanent": true
+    },
+    {
+      "source": "/tr/petrol-mavisi-ekran/",
+      "destination": "/tr/tam-ekran-renk-secici/",
+      "permanent": true
+    },
+    {
+      "source": "/ja/tiru-gamen/",
+      "destination": "/ja/zen-gamen-kara-pikka/",
+      "permanent": true
+    },
+    {
+      "source": "/ko/til-hwamyeon/",
+      "destination": "/ko/jeonche-hwamyeon-saeksang-seontaekgi/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/biryuzovyj-ekran/",
+      "destination": "/ru/polnoekrannyj-vybor-cveta/",
+      "permanent": true
+    },
+    {
+      "source": "/ar/shasha-fayrouziyya/",
+      "destination": "/ar/adāt-ikhtiyar-al-lawn-bi-kamil-al-shasha/",
+      "permanent": true
+    },
+    {
+      "source": "/cream-screen/",
+      "destination": "/color-picker-fullscreen/",
+      "permanent": true
+    },
+    {
+      "source": "/es/pantalla-crema/",
+      "destination": "/es/selector-color-pantalla-completa/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/ecran-creme/",
+      "destination": "/fr/selecteur-couleur-plein-ecran/",
+      "permanent": true
+    },
+    {
+      "source": "/de/creme-bildschirm/",
+      "destination": "/de/vollbild-farbwaehler/",
+      "permanent": true
+    },
+    {
+      "source": "/pt/tela-creme/",
+      "destination": "/pt/seletor-cor-tela-cheia/",
+      "permanent": true
+    },
+    {
+      "source": "/id/layar-krem/",
+      "destination": "/id/pemilih-warna-layar-penuh/",
+      "permanent": true
+    },
+    {
+      "source": "/it/schermo-crema/",
+      "destination": "/it/selettore-colore-schermo-intero/",
+      "permanent": true
+    },
+    {
+      "source": "/nl/creme-scherm/",
+      "destination": "/nl/kleurkiezer-volledig-scherm/",
+      "permanent": true
+    },
+    {
+      "source": "/pl/kremowy-ekran/",
+      "destination": "/pl/pelnoekranowy-wybor-koloru/",
+      "permanent": true
+    },
+    {
+      "source": "/tr/krem-ekran/",
+      "destination": "/tr/tam-ekran-renk-secici/",
+      "permanent": true
+    },
+    {
+      "source": "/ja/kurimu-gamen/",
+      "destination": "/ja/zen-gamen-kara-pikka/",
+      "permanent": true
+    },
+    {
+      "source": "/ko/keurim-hwamyeon/",
+      "destination": "/ko/jeonche-hwamyeon-saeksang-seontaekgi/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/kremovyj-ekran/",
+      "destination": "/ru/polnoekrannyj-vybor-cveta/",
+      "permanent": true
+    },
+    {
+      "source": "/ar/shasha-qishtiyya/",
+      "destination": "/ar/adāt-ikhtiyar-al-lawn-bi-kamil-al-shasha/",
+      "permanent": true
+    },
+    {
+      "source": "/beige-screen/",
+      "destination": "/color-picker-fullscreen/",
+      "permanent": true
+    },
+    {
+      "source": "/es/pantalla-beige/",
+      "destination": "/es/selector-color-pantalla-completa/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/ecran-beige/",
+      "destination": "/fr/selecteur-couleur-plein-ecran/",
+      "permanent": true
+    },
+    {
+      "source": "/de/beiger-bildschirm/",
+      "destination": "/de/vollbild-farbwaehler/",
+      "permanent": true
+    },
+    {
+      "source": "/pt/tela-bege/",
+      "destination": "/pt/seletor-cor-tela-cheia/",
+      "permanent": true
+    },
+    {
+      "source": "/id/layar-krem-muda/",
+      "destination": "/id/pemilih-warna-layar-penuh/",
+      "permanent": true
+    },
+    {
+      "source": "/it/schermo-beige/",
+      "destination": "/it/selettore-colore-schermo-intero/",
+      "permanent": true
+    },
+    {
+      "source": "/nl/beige-scherm/",
+      "destination": "/nl/kleurkiezer-volledig-scherm/",
+      "permanent": true
+    },
+    {
+      "source": "/pl/bezowy-ekran/",
+      "destination": "/pl/pelnoekranowy-wybor-koloru/",
+      "permanent": true
+    },
+    {
+      "source": "/tr/bej-ekran/",
+      "destination": "/tr/tam-ekran-renk-secici/",
+      "permanent": true
+    },
+    {
+      "source": "/ja/beju-gamen/",
+      "destination": "/ja/zen-gamen-kara-pikka/",
+      "permanent": true
+    },
+    {
+      "source": "/ko/beiji-hwamyeon/",
+      "destination": "/ko/jeonche-hwamyeon-saeksang-seontaekgi/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/bezhevyj-ekran/",
+      "destination": "/ru/polnoekrannyj-vybor-cveta/",
+      "permanent": true
+    },
+    {
+      "source": "/ar/shasha-bij/",
+      "destination": "/ar/adāt-ikhtiyar-al-lawn-bi-kamil-al-shasha/",
+      "permanent": true
+    },
+    {
+      "source": "/lavender-screen/",
+      "destination": "/color-picker-fullscreen/",
+      "permanent": true
+    },
+    {
+      "source": "/es/pantalla-lavanda/",
+      "destination": "/es/selector-color-pantalla-completa/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/ecran-lavande/",
+      "destination": "/fr/selecteur-couleur-plein-ecran/",
+      "permanent": true
+    },
+    {
+      "source": "/de/lavendel-bildschirm/",
+      "destination": "/de/vollbild-farbwaehler/",
+      "permanent": true
+    },
+    {
+      "source": "/pt/tela-lavanda/",
+      "destination": "/pt/seletor-cor-tela-cheia/",
+      "permanent": true
+    },
+    {
+      "source": "/id/layar-lavender/",
+      "destination": "/id/pemilih-warna-layar-penuh/",
+      "permanent": true
+    },
+    {
+      "source": "/it/schermo-lavanda/",
+      "destination": "/it/selettore-colore-schermo-intero/",
+      "permanent": true
+    },
+    {
+      "source": "/nl/lavendel-scherm/",
+      "destination": "/nl/kleurkiezer-volledig-scherm/",
+      "permanent": true
+    },
+    {
+      "source": "/pl/lawendowy-ekran/",
+      "destination": "/pl/pelnoekranowy-wybor-koloru/",
+      "permanent": true
+    },
+    {
+      "source": "/tr/lavanta-ekran/",
+      "destination": "/tr/tam-ekran-renk-secici/",
+      "permanent": true
+    },
+    {
+      "source": "/ja/rabenda-gamen/",
+      "destination": "/ja/zen-gamen-kara-pikka/",
+      "permanent": true
+    },
+    {
+      "source": "/ko/raebendeo-hwamyeon/",
+      "destination": "/ko/jeonche-hwamyeon-saeksang-seontaekgi/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/lavandovyj-ekran/",
+      "destination": "/ru/polnoekrannyj-vybor-cveta/",
+      "permanent": true
+    },
+    {
+      "source": "/ar/shasha-khozama/",
+      "destination": "/ar/adāt-ikhtiyar-al-lawn-bi-kamil-al-shasha/",
+      "permanent": true
+    },
+    {
+      "source": "/cyan-screen/",
+      "destination": "/color-picker-fullscreen/",
+      "permanent": true
+    },
+    {
+      "source": "/es/pantalla-cian/",
+      "destination": "/es/selector-color-pantalla-completa/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/ecran-cyan/",
+      "destination": "/fr/selecteur-couleur-plein-ecran/",
+      "permanent": true
+    },
+    {
+      "source": "/de/cyan-bildschirm/",
+      "destination": "/de/vollbild-farbwaehler/",
+      "permanent": true
+    },
+    {
+      "source": "/pt/tela-ciano/",
+      "destination": "/pt/seletor-cor-tela-cheia/",
+      "permanent": true
+    },
+    {
+      "source": "/id/layar-sian/",
+      "destination": "/id/pemilih-warna-layar-penuh/",
+      "permanent": true
+    },
+    {
+      "source": "/it/schermo-ciano/",
+      "destination": "/it/selettore-colore-schermo-intero/",
+      "permanent": true
+    },
+    {
+      "source": "/nl/cyaan-scherm/",
+      "destination": "/nl/kleurkiezer-volledig-scherm/",
+      "permanent": true
+    },
+    {
+      "source": "/pl/cyjan-ekran/",
+      "destination": "/pl/pelnoekranowy-wybor-koloru/",
+      "permanent": true
+    },
+    {
+      "source": "/tr/camgobegi-ekran/",
+      "destination": "/tr/tam-ekran-renk-secici/",
+      "permanent": true
+    },
+    {
+      "source": "/ja/shian-gamen/",
+      "destination": "/ja/zen-gamen-kara-pikka/",
+      "permanent": true
+    },
+    {
+      "source": "/ko/sian-hwamyeon/",
+      "destination": "/ko/jeonche-hwamyeon-saeksang-seontaekgi/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/cianovyj-ekran/",
+      "destination": "/ru/polnoekrannyj-vybor-cveta/",
+      "permanent": true
+    },
+    {
+      "source": "/ar/shasha-samawiyya-nasiya/",
+      "destination": "/ar/adāt-ikhtiyar-al-lawn-bi-kamil-al-shasha/",
+      "permanent": true
+    },
+    {
+      "source": "/maroon-screen/",
+      "destination": "/color-picker-fullscreen/",
+      "permanent": true
+    },
+    {
+      "source": "/es/pantalla-granate/",
+      "destination": "/es/selector-color-pantalla-completa/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/ecran-bordeaux/",
+      "destination": "/fr/selecteur-couleur-plein-ecran/",
+      "permanent": true
+    },
+    {
+      "source": "/de/kastanie-bildschirm/",
+      "destination": "/de/vollbild-farbwaehler/",
+      "permanent": true
+    },
+    {
+      "source": "/pt/tela-marrom-avermelhado/",
+      "destination": "/pt/seletor-cor-tela-cheia/",
+      "permanent": true
+    },
+    {
+      "source": "/id/layar-marun/",
+      "destination": "/id/pemilih-warna-layar-penuh/",
+      "permanent": true
+    },
+    {
+      "source": "/it/schermo-bordeaux/",
+      "destination": "/it/selettore-colore-schermo-intero/",
+      "permanent": true
+    },
+    {
+      "source": "/nl/kastanjebruin-scherm/",
+      "destination": "/nl/kleurkiezer-volledig-scherm/",
+      "permanent": true
+    },
+    {
+      "source": "/pl/bordowy-ekran/",
+      "destination": "/pl/pelnoekranowy-wybor-koloru/",
+      "permanent": true
+    },
+    {
+      "source": "/tr/bordo-ekran/",
+      "destination": "/tr/tam-ekran-renk-secici/",
+      "permanent": true
+    },
+    {
+      "source": "/ja/marun-gamen/",
+      "destination": "/ja/zen-gamen-kara-pikka/",
+      "permanent": true
+    },
+    {
+      "source": "/ko/marun-hwamyeon/",
+      "destination": "/ko/jeonche-hwamyeon-saeksang-seontaekgi/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/bordovyj-ekran/",
+      "destination": "/ru/polnoekrannyj-vybor-cveta/",
+      "permanent": true
+    },
+    {
+      "source": "/ar/shasha-unnabiyya/",
+      "destination": "/ar/adāt-ikhtiyar-al-lawn-bi-kamil-al-shasha/",
+      "permanent": true
+    },
+    {
+      "source": "/violet-screen/",
+      "destination": "/color-picker-fullscreen/",
+      "permanent": true
+    },
+    {
+      "source": "/es/pantalla-violeta/",
+      "destination": "/es/selector-color-pantalla-completa/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/ecran-pourpre/",
+      "destination": "/fr/selecteur-couleur-plein-ecran/",
+      "permanent": true
+    },
+    {
+      "source": "/de/violett-bildschirm/",
+      "destination": "/de/vollbild-farbwaehler/",
+      "permanent": true
+    },
+    {
+      "source": "/pt/tela-violeta/",
+      "destination": "/pt/seletor-cor-tela-cheia/",
+      "permanent": true
+    },
+    {
+      "source": "/id/layar-violet/",
+      "destination": "/id/pemilih-warna-layar-penuh/",
+      "permanent": true
+    },
+    {
+      "source": "/it/schermo-violetto/",
+      "destination": "/it/selettore-colore-schermo-intero/",
+      "permanent": true
+    },
+    {
+      "source": "/nl/violet-scherm/",
+      "destination": "/nl/kleurkiezer-volledig-scherm/",
+      "permanent": true
+    },
+    {
+      "source": "/pl/fiolkowy-ekran/",
+      "destination": "/pl/pelnoekranowy-wybor-koloru/",
+      "permanent": true
+    },
+    {
+      "source": "/tr/menekse-ekran/",
+      "destination": "/tr/tam-ekran-renk-secici/",
+      "permanent": true
+    },
+    {
+      "source": "/ja/baioretto-gamen/",
+      "destination": "/ja/zen-gamen-kara-pikka/",
+      "permanent": true
+    },
+    {
+      "source": "/ko/baiollet-hwamyeon/",
+      "destination": "/ko/jeonche-hwamyeon-saeksang-seontaekgi/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/purpurnyj-ekran/",
+      "destination": "/ru/polnoekrannyj-vybor-cveta/",
+      "permanent": true
+    },
+    {
+      "source": "/ar/shasha-laylakiyya/",
+      "destination": "/ar/adāt-ikhtiyar-al-lawn-bi-kamil-al-shasha/",
+      "permanent": true
+    },
+    {
+      "source": "/forest-background/",
+      "destination": "/gradient-background/",
+      "permanent": true
+    },
+    {
+      "source": "/es/fondo-bosque/",
+      "destination": "/es/fondo-degradado/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/fond-foret/",
+      "destination": "/fr/fond-degrade/",
+      "permanent": true
+    },
+    {
+      "source": "/de/wald-hintergrund/",
+      "destination": "/de/farbverlauf-hintergrund/",
+      "permanent": true
+    },
+    {
+      "source": "/pt/fundo-floresta/",
+      "destination": "/pt/fundo-degrade/",
+      "permanent": true
+    },
+    {
+      "source": "/id/latar-belakang-hutan/",
+      "destination": "/id/latar-belakang-gradasi/",
+      "permanent": true
+    },
+    {
+      "source": "/it/sfondo-foresta/",
+      "destination": "/it/sfondo-sfumato/",
+      "permanent": true
+    },
+    {
+      "source": "/nl/bos-achtergrond/",
+      "destination": "/nl/verloop-achtergrond/",
+      "permanent": true
+    },
+    {
+      "source": "/pl/tlo-las/",
+      "destination": "/pl/tlo-gradient/",
+      "permanent": true
+    },
+    {
+      "source": "/tr/orman-arka-plan/",
+      "destination": "/tr/gradyan-arka-plan/",
+      "permanent": true
+    },
+    {
+      "source": "/ja/mori-haikei/",
+      "destination": "/ja/guradeshon-haikei/",
+      "permanent": true
+    },
+    {
+      "source": "/ko/sup-bae-gyeong/",
+      "destination": "/ko/geuradae-isyeon-bae-gyeong/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/fon-les/",
+      "destination": "/ru/fon-gradient/",
+      "permanent": true
+    },
+    {
+      "source": "/ar/khalfiyyat-ghaba/",
+      "destination": "/ar/khalfiyyat-tadarruj/",
+      "permanent": true
+    },
+    {
+      "source": "/fire-background/",
+      "destination": "/gradient-background/",
+      "permanent": true
+    },
+    {
+      "source": "/es/fondo-fuego/",
+      "destination": "/es/fondo-degradado/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/fond-feu/",
+      "destination": "/fr/fond-degrade/",
+      "permanent": true
+    },
+    {
+      "source": "/de/feuer-hintergrund/",
+      "destination": "/de/farbverlauf-hintergrund/",
+      "permanent": true
+    },
+    {
+      "source": "/pt/fundo-fogo/",
+      "destination": "/pt/fundo-degrade/",
+      "permanent": true
+    },
+    {
+      "source": "/id/latar-belakang-api/",
+      "destination": "/id/latar-belakang-gradasi/",
+      "permanent": true
+    },
+    {
+      "source": "/it/sfondo-fuoco/",
+      "destination": "/it/sfondo-sfumato/",
+      "permanent": true
+    },
+    {
+      "source": "/nl/vuur-achtergrond/",
+      "destination": "/nl/verloop-achtergrond/",
+      "permanent": true
+    },
+    {
+      "source": "/pl/tlo-ogien/",
+      "destination": "/pl/tlo-gradient/",
+      "permanent": true
+    },
+    {
+      "source": "/tr/ates-arka-plan/",
+      "destination": "/tr/gradyan-arka-plan/",
+      "permanent": true
+    },
+    {
+      "source": "/ja/honoo-haikei/",
+      "destination": "/ja/guradeshon-haikei/",
+      "permanent": true
+    },
+    {
+      "source": "/ko/bul-bae-gyeong/",
+      "destination": "/ko/geuradae-isyeon-bae-gyeong/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/fon-ogon/",
+      "destination": "/ru/fon-gradient/",
+      "permanent": true
+    },
+    {
+      "source": "/ar/khalfiyyat-nar/",
+      "destination": "/ar/khalfiyyat-tadarruj/",
+      "permanent": true
+    },
+    {
+      "source": "/wood-background/",
+      "destination": "/gradient-background/",
+      "permanent": true
+    },
+    {
+      "source": "/es/fondo-madera/",
+      "destination": "/es/fondo-degradado/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/fond-bois/",
+      "destination": "/fr/fond-degrade/",
+      "permanent": true
+    },
+    {
+      "source": "/de/holz-hintergrund/",
+      "destination": "/de/farbverlauf-hintergrund/",
+      "permanent": true
+    },
+    {
+      "source": "/pt/fundo-madeira/",
+      "destination": "/pt/fundo-degrade/",
+      "permanent": true
+    },
+    {
+      "source": "/id/latar-belakang-kayu/",
+      "destination": "/id/latar-belakang-gradasi/",
+      "permanent": true
+    },
+    {
+      "source": "/it/sfondo-legno/",
+      "destination": "/it/sfondo-sfumato/",
+      "permanent": true
+    },
+    {
+      "source": "/nl/hout-achtergrond/",
+      "destination": "/nl/verloop-achtergrond/",
+      "permanent": true
+    },
+    {
+      "source": "/pl/tlo-drewno/",
+      "destination": "/pl/tlo-gradient/",
+      "permanent": true
+    },
+    {
+      "source": "/tr/ahsap-arka-plan/",
+      "destination": "/tr/gradyan-arka-plan/",
+      "permanent": true
+    },
+    {
+      "source": "/ja/mokume-haikei/",
+      "destination": "/ja/guradeshon-haikei/",
+      "permanent": true
+    },
+    {
+      "source": "/ko/namu-bae-gyeong/",
+      "destination": "/ko/geuradae-isyeon-bae-gyeong/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/fon-derevo/",
+      "destination": "/ru/fon-gradient/",
+      "permanent": true
+    },
+    {
+      "source": "/ar/khalfiyyat-khashab/",
+      "destination": "/ar/khalfiyyat-tadarruj/",
+      "permanent": true
+    },
+    {
+      "source": "/water-background/",
+      "destination": "/gradient-background/",
+      "permanent": true
+    },
+    {
+      "source": "/es/fondo-agua/",
+      "destination": "/es/fondo-degradado/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/fond-eau/",
+      "destination": "/fr/fond-degrade/",
+      "permanent": true
+    },
+    {
+      "source": "/de/wasser-hintergrund/",
+      "destination": "/de/farbverlauf-hintergrund/",
+      "permanent": true
+    },
+    {
+      "source": "/pt/fundo-agua/",
+      "destination": "/pt/fundo-degrade/",
+      "permanent": true
+    },
+    {
+      "source": "/id/latar-belakang-air/",
+      "destination": "/id/latar-belakang-gradasi/",
+      "permanent": true
+    },
+    {
+      "source": "/it/sfondo-acqua-texture/",
+      "destination": "/it/sfondo-sfumato/",
+      "permanent": true
+    },
+    {
+      "source": "/nl/water-achtergrond/",
+      "destination": "/nl/verloop-achtergrond/",
+      "permanent": true
+    },
+    {
+      "source": "/pl/tlo-woda/",
+      "destination": "/pl/tlo-gradient/",
+      "permanent": true
+    },
+    {
+      "source": "/tr/su-arka-plan/",
+      "destination": "/tr/gradyan-arka-plan/",
+      "permanent": true
+    },
+    {
+      "source": "/ja/mizu-haikei/",
+      "destination": "/ja/guradeshon-haikei/",
+      "permanent": true
+    },
+    {
+      "source": "/ko/mul-bae-gyeong/",
+      "destination": "/ko/geuradae-isyeon-bae-gyeong/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/fon-voda/",
+      "destination": "/ru/fon-gradient/",
+      "permanent": true
+    },
+    {
+      "source": "/ar/khalfiyyat-ma/",
+      "destination": "/ar/khalfiyyat-tadarruj/",
+      "permanent": true
+    },
+    {
+      "source": "/city-background/",
+      "destination": "/gradient-background/",
+      "permanent": true
+    },
+    {
+      "source": "/es/fondo-ciudad/",
+      "destination": "/es/fondo-degradado/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/fond-ville/",
+      "destination": "/fr/fond-degrade/",
+      "permanent": true
+    },
+    {
+      "source": "/de/stadt-hintergrund/",
+      "destination": "/de/farbverlauf-hintergrund/",
+      "permanent": true
+    },
+    {
+      "source": "/pt/fundo-cidade/",
+      "destination": "/pt/fundo-degrade/",
+      "permanent": true
+    },
+    {
+      "source": "/id/latar-belakang-kota/",
+      "destination": "/id/latar-belakang-gradasi/",
+      "permanent": true
+    },
+    {
+      "source": "/it/sfondo-citta/",
+      "destination": "/it/sfondo-sfumato/",
+      "permanent": true
+    },
+    {
+      "source": "/nl/stad-achtergrond/",
+      "destination": "/nl/verloop-achtergrond/",
+      "permanent": true
+    },
+    {
+      "source": "/pl/tlo-miasto/",
+      "destination": "/pl/tlo-gradient/",
+      "permanent": true
+    },
+    {
+      "source": "/tr/sehir-arka-plan/",
+      "destination": "/tr/gradyan-arka-plan/",
+      "permanent": true
+    },
+    {
+      "source": "/ja/toshi-haikei/",
+      "destination": "/ja/guradeshon-haikei/",
+      "permanent": true
+    },
+    {
+      "source": "/ko/dosi-bae-gyeong/",
+      "destination": "/ko/geuradae-isyeon-bae-gyeong/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/fon-gorod/",
+      "destination": "/ru/fon-gradient/",
+      "permanent": true
+    },
+    {
+      "source": "/ar/khalfiyyat-madeena/",
+      "destination": "/ar/khalfiyyat-tadarruj/",
+      "permanent": true
+    },
+    {
+      "source": "/ocean-background/",
+      "destination": "/gradient-background/",
+      "permanent": true
+    },
+    {
+      "source": "/es/fondo-oceano/",
+      "destination": "/es/fondo-degradado/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/fond-ocean/",
+      "destination": "/fr/fond-degrade/",
+      "permanent": true
+    },
+    {
+      "source": "/de/ozean-hintergrund/",
+      "destination": "/de/farbverlauf-hintergrund/",
+      "permanent": true
+    },
+    {
+      "source": "/pt/fundo-oceano/",
+      "destination": "/pt/fundo-degrade/",
+      "permanent": true
+    },
+    {
+      "source": "/id/latar-belakang-samudra/",
+      "destination": "/id/latar-belakang-gradasi/",
+      "permanent": true
+    },
+    {
+      "source": "/it/sfondo-oceano/",
+      "destination": "/it/sfondo-sfumato/",
+      "permanent": true
+    },
+    {
+      "source": "/nl/oceaan-achtergrond/",
+      "destination": "/nl/verloop-achtergrond/",
+      "permanent": true
+    },
+    {
+      "source": "/pl/tlo-ocean/",
+      "destination": "/pl/tlo-gradient/",
+      "permanent": true
+    },
+    {
+      "source": "/tr/okyanus-arka-plan/",
+      "destination": "/tr/gradyan-arka-plan/",
+      "permanent": true
+    },
+    {
+      "source": "/ja/umi-haikei/",
+      "destination": "/ja/guradeshon-haikei/",
+      "permanent": true
+    },
+    {
+      "source": "/ko/bada-bae-gyeong/",
+      "destination": "/ko/geuradae-isyeon-bae-gyeong/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/fon-okean/",
+      "destination": "/ru/fon-gradient/",
+      "permanent": true
+    },
+    {
+      "source": "/ar/khalfiyyat-moheet/",
+      "destination": "/ar/khalfiyyat-tadarruj/",
+      "permanent": true
+    },
+    {
+      "source": "/galaxy-background/",
+      "destination": "/gradient-background/",
+      "permanent": true
+    },
+    {
+      "source": "/es/fondo-galaxia/",
+      "destination": "/es/fondo-degradado/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/fond-galaxie/",
+      "destination": "/fr/fond-degrade/",
+      "permanent": true
+    },
+    {
+      "source": "/de/galaxie-hintergrund/",
+      "destination": "/de/farbverlauf-hintergrund/",
+      "permanent": true
+    },
+    {
+      "source": "/pt/fundo-galaxia/",
+      "destination": "/pt/fundo-degrade/",
+      "permanent": true
+    },
+    {
+      "source": "/id/latar-belakang-galaksi/",
+      "destination": "/id/latar-belakang-gradasi/",
+      "permanent": true
+    },
+    {
+      "source": "/it/sfondo-galassia/",
+      "destination": "/it/sfondo-sfumato/",
+      "permanent": true
+    },
+    {
+      "source": "/nl/melkweg-achtergrond/",
+      "destination": "/nl/verloop-achtergrond/",
+      "permanent": true
+    },
+    {
+      "source": "/pl/tlo-galaktyka/",
+      "destination": "/pl/tlo-gradient/",
+      "permanent": true
+    },
+    {
+      "source": "/tr/galaksi-arka-plan/",
+      "destination": "/tr/gradyan-arka-plan/",
+      "permanent": true
+    },
+    {
+      "source": "/ja/ginga-haikei/",
+      "destination": "/ja/guradeshon-haikei/",
+      "permanent": true
+    },
+    {
+      "source": "/ko/eunhasu-bae-gyeong/",
+      "destination": "/ko/geuradae-isyeon-bae-gyeong/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/fon-galaktika/",
+      "destination": "/ru/fon-gradient/",
+      "permanent": true
+    },
+    {
+      "source": "/ar/khalfiyyat-majara/",
+      "destination": "/ar/khalfiyyat-tadarruj/",
+      "permanent": true
+    },
+    {
+      "source": "/silver-background/",
+      "destination": "/gradient-background/",
+      "permanent": true
+    },
+    {
+      "source": "/es/fondo-plateado/",
+      "destination": "/es/fondo-degradado/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/fond-argent/",
+      "destination": "/fr/fond-degrade/",
+      "permanent": true
+    },
+    {
+      "source": "/de/silber-hintergrund/",
+      "destination": "/de/farbverlauf-hintergrund/",
+      "permanent": true
+    },
+    {
+      "source": "/pt/fundo-prateado/",
+      "destination": "/pt/fundo-degrade/",
+      "permanent": true
+    },
+    {
+      "source": "/id/latar-belakang-perak/",
+      "destination": "/id/latar-belakang-gradasi/",
+      "permanent": true
+    },
+    {
+      "source": "/it/sfondo-argento/",
+      "destination": "/it/sfondo-sfumato/",
+      "permanent": true
+    },
+    {
+      "source": "/nl/zilver-achtergrond/",
+      "destination": "/nl/verloop-achtergrond/",
+      "permanent": true
+    },
+    {
+      "source": "/pl/tlo-srebro/",
+      "destination": "/pl/tlo-gradient/",
+      "permanent": true
+    },
+    {
+      "source": "/tr/gumus-arka-plan/",
+      "destination": "/tr/gradyan-arka-plan/",
+      "permanent": true
+    },
+    {
+      "source": "/ja/gin-haikei/",
+      "destination": "/ja/guradeshon-haikei/",
+      "permanent": true
+    },
+    {
+      "source": "/ko/eunsaek-bae-gyeong/",
+      "destination": "/ko/geuradae-isyeon-bae-gyeong/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/fon-serebro/",
+      "destination": "/ru/fon-gradient/",
+      "permanent": true
+    },
+    {
+      "source": "/ar/khalfiyyat-fidda/",
+      "destination": "/ar/khalfiyyat-tadarruj/",
+      "permanent": true
+    },
+    {
+      "source": "/snow-background/",
+      "destination": "/gradient-background/",
+      "permanent": true
+    },
+    {
+      "source": "/es/fondo-nieve/",
+      "destination": "/es/fondo-degradado/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/fond-neige/",
+      "destination": "/fr/fond-degrade/",
+      "permanent": true
+    },
+    {
+      "source": "/de/schnee-hintergrund/",
+      "destination": "/de/farbverlauf-hintergrund/",
+      "permanent": true
+    },
+    {
+      "source": "/pt/fundo-neve/",
+      "destination": "/pt/fundo-degrade/",
+      "permanent": true
+    },
+    {
+      "source": "/id/latar-belakang-salju/",
+      "destination": "/id/latar-belakang-gradasi/",
+      "permanent": true
+    },
+    {
+      "source": "/it/sfondo-neve/",
+      "destination": "/it/sfondo-sfumato/",
+      "permanent": true
+    },
+    {
+      "source": "/nl/sneeuw-achtergrond/",
+      "destination": "/nl/verloop-achtergrond/",
+      "permanent": true
+    },
+    {
+      "source": "/pl/tlo-snieg/",
+      "destination": "/pl/tlo-gradient/",
+      "permanent": true
+    },
+    {
+      "source": "/tr/kar-arka-plan/",
+      "destination": "/tr/gradyan-arka-plan/",
+      "permanent": true
+    },
+    {
+      "source": "/ja/yuki-haikei/",
+      "destination": "/ja/guradeshon-haikei/",
+      "permanent": true
+    },
+    {
+      "source": "/ko/nun-bae-gyeong/",
+      "destination": "/ko/geuradae-isyeon-bae-gyeong/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/fon-sneg/",
+      "destination": "/ru/fon-gradient/",
+      "permanent": true
+    },
+    {
+      "source": "/ar/khalfiyyat-thalj/",
+      "destination": "/ar/khalfiyyat-tadarruj/",
+      "permanent": true
+    },
+    {
+      "source": "/carbon-fiber-background/",
+      "destination": "/gradient-background/",
+      "permanent": true
+    },
+    {
+      "source": "/es/fondo-fibra-carbono/",
+      "destination": "/es/fondo-degradado/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/fond-fibre-carbone/",
+      "destination": "/fr/fond-degrade/",
+      "permanent": true
+    },
+    {
+      "source": "/de/carbon-hintergrund/",
+      "destination": "/de/farbverlauf-hintergrund/",
+      "permanent": true
+    },
+    {
+      "source": "/pt/fundo-fibra-carbono/",
+      "destination": "/pt/fundo-degrade/",
+      "permanent": true
+    },
+    {
+      "source": "/id/latar-belakang-serat-karbon/",
+      "destination": "/id/latar-belakang-gradasi/",
+      "permanent": true
+    },
+    {
+      "source": "/it/sfondo-fibra-di-carbonio/",
+      "destination": "/it/sfondo-sfumato/",
+      "permanent": true
+    },
+    {
+      "source": "/nl/koolstofvezel-achtergrond/",
+      "destination": "/nl/verloop-achtergrond/",
+      "permanent": true
+    },
+    {
+      "source": "/pl/tlo-wlokno-weglowe/",
+      "destination": "/pl/tlo-gradient/",
+      "permanent": true
+    },
+    {
+      "source": "/tr/karbon-fiber-arka-plan/",
+      "destination": "/tr/gradyan-arka-plan/",
+      "permanent": true
+    },
+    {
+      "source": "/ja/kabon-faiba-haikei/",
+      "destination": "/ja/guradeshon-haikei/",
+      "permanent": true
+    },
+    {
+      "source": "/ko/kabon-seomyu-bae-gyeong/",
+      "destination": "/ko/geuradae-isyeon-bae-gyeong/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/fon-uglerodnoe-volokno/",
+      "destination": "/ru/fon-gradient/",
+      "permanent": true
+    },
+    {
+      "source": "/ar/khalfiyyat-alyāf-al-karbon/",
+      "destination": "/ar/khalfiyyat-tadarruj/",
+      "permanent": true
+    },
+    {
+      "source": "/concrete-background/",
+      "destination": "/gradient-background/",
+      "permanent": true
+    },
+    {
+      "source": "/es/fondo-hormigon/",
+      "destination": "/es/fondo-degradado/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/fond-beton/",
+      "destination": "/fr/fond-degrade/",
+      "permanent": true
+    },
+    {
+      "source": "/de/beton-hintergrund/",
+      "destination": "/de/farbverlauf-hintergrund/",
+      "permanent": true
+    },
+    {
+      "source": "/pt/fundo-concreto/",
+      "destination": "/pt/fundo-degrade/",
+      "permanent": true
+    },
+    {
+      "source": "/id/latar-belakang-beton/",
+      "destination": "/id/latar-belakang-gradasi/",
+      "permanent": true
+    },
+    {
+      "source": "/it/sfondo-cemento/",
+      "destination": "/it/sfondo-sfumato/",
+      "permanent": true
+    },
+    {
+      "source": "/nl/beton-achtergrond/",
+      "destination": "/nl/verloop-achtergrond/",
+      "permanent": true
+    },
+    {
+      "source": "/pl/tlo-beton/",
+      "destination": "/pl/tlo-gradient/",
+      "permanent": true
+    },
+    {
+      "source": "/tr/beton-arka-plan/",
+      "destination": "/tr/gradyan-arka-plan/",
+      "permanent": true
+    },
+    {
+      "source": "/ja/konkurito-haikei/",
+      "destination": "/ja/guradeshon-haikei/",
+      "permanent": true
+    },
+    {
+      "source": "/ko/konkeuriteu-bae-gyeong/",
+      "destination": "/ko/geuradae-isyeon-bae-gyeong/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/fon-beton/",
+      "destination": "/ru/fon-gradient/",
+      "permanent": true
+    },
+    {
+      "source": "/ar/khalfiyyat-kharsana/",
+      "destination": "/ar/khalfiyyat-tadarruj/",
+      "permanent": true
+    },
+    {
+      "source": "/white-wallpaper-4k/",
+      "destination": "/white-wallpaper/",
+      "permanent": true
+    },
+    {
+      "source": "/es/fondo-blanco-4k/",
+      "destination": "/es/fondo-blanco/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/fond-ecran-blanc-4k/",
+      "destination": "/fr/fond-ecran-blanc/",
+      "permanent": true
+    },
+    {
+      "source": "/de/weisses-hintergrundbild-4k/",
+      "destination": "/de/weisses-hintergrundbild/",
+      "permanent": true
+    },
+    {
+      "source": "/pt/papel-de-parede-branco-4k/",
+      "destination": "/pt/papel-de-parede-branco/",
+      "permanent": true
+    },
+    {
+      "source": "/id/wallpaper-putih-4k/",
+      "destination": "/id/wallpaper-putih/",
+      "permanent": true
+    },
+    {
+      "source": "/it/sfondo-bianco-4k/",
+      "destination": "/it/sfondo-bianco/",
+      "permanent": true
+    },
+    {
+      "source": "/nl/witte-achtergrond-4k/",
+      "destination": "/nl/witte-achtergrond/",
+      "permanent": true
+    },
+    {
+      "source": "/pl/biale-tlo-4k/",
+      "destination": "/pl/biale-tlo/",
+      "permanent": true
+    },
+    {
+      "source": "/tr/beyaz-duvar-kagidi-4k/",
+      "destination": "/tr/beyaz-duvar-kagidi/",
+      "permanent": true
+    },
+    {
+      "source": "/ja/shiroi-kabegami-4k/",
+      "destination": "/ja/shiroi-kabegami/",
+      "permanent": true
+    },
+    {
+      "source": "/ko/hayan-bae-gyeong-hwamyeon-4k/",
+      "destination": "/ko/hayan-bae-gyeong-hwamyeon/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/belye-oboi-4k/",
+      "destination": "/ru/belye-oboi/",
+      "permanent": true
+    },
+    {
+      "source": "/ar/khalfiyyat-bayda-4k/",
+      "destination": "/ar/khalfiyyat-bayda/",
+      "permanent": true
+    },
+    {
+      "source": "/white-wallpaper-8k/",
+      "destination": "/white-wallpaper/",
+      "permanent": true
+    },
+    {
+      "source": "/es/fondo-blanco-8k/",
+      "destination": "/es/fondo-blanco/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/fond-ecran-blanc-8k/",
+      "destination": "/fr/fond-ecran-blanc/",
+      "permanent": true
+    },
+    {
+      "source": "/de/weisses-hintergrundbild-8k/",
+      "destination": "/de/weisses-hintergrundbild/",
+      "permanent": true
+    },
+    {
+      "source": "/pt/papel-de-parede-branco-8k/",
+      "destination": "/pt/papel-de-parede-branco/",
+      "permanent": true
+    },
+    {
+      "source": "/id/wallpaper-putih-8k/",
+      "destination": "/id/wallpaper-putih/",
+      "permanent": true
+    },
+    {
+      "source": "/it/sfondo-bianco-8k/",
+      "destination": "/it/sfondo-bianco/",
+      "permanent": true
+    },
+    {
+      "source": "/nl/witte-achtergrond-8k/",
+      "destination": "/nl/witte-achtergrond/",
+      "permanent": true
+    },
+    {
+      "source": "/pl/biale-tlo-8k/",
+      "destination": "/pl/biale-tlo/",
+      "permanent": true
+    },
+    {
+      "source": "/tr/beyaz-duvar-kagidi-8k/",
+      "destination": "/tr/beyaz-duvar-kagidi/",
+      "permanent": true
+    },
+    {
+      "source": "/ja/shiroi-kabegami-8k/",
+      "destination": "/ja/shiroi-kabegami/",
+      "permanent": true
+    },
+    {
+      "source": "/ko/hayan-bae-gyeong-hwamyeon-8k/",
+      "destination": "/ko/hayan-bae-gyeong-hwamyeon/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/belye-oboi-8k/",
+      "destination": "/ru/belye-oboi/",
+      "permanent": true
+    },
+    {
+      "source": "/ar/khalfiyyat-bayda-8k/",
+      "destination": "/ar/khalfiyyat-bayda/",
+      "permanent": true
+    },
+    {
+      "source": "/white-background-for-iphone/",
+      "destination": "/white-wallpaper/",
+      "permanent": true
+    },
+    {
+      "source": "/es/fondo-blanco-iphone/",
+      "destination": "/es/fondo-blanco/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/fond-blanc-pour-iphone/",
+      "destination": "/fr/fond-ecran-blanc/",
+      "permanent": true
+    },
+    {
+      "source": "/de/weisser-hintergrund-iphone/",
+      "destination": "/de/weisses-hintergrundbild/",
+      "permanent": true
+    },
+    {
+      "source": "/pt/fundo-branco-para-iphone/",
+      "destination": "/pt/papel-de-parede-branco/",
+      "permanent": true
+    },
+    {
+      "source": "/id/latar-belakang-putih-iphone/",
+      "destination": "/id/wallpaper-putih/",
+      "permanent": true
+    },
+    {
+      "source": "/it/sfondo-bianco-iphone/",
+      "destination": "/it/sfondo-bianco/",
+      "permanent": true
+    },
+    {
+      "source": "/nl/witte-achtergrond-iphone/",
+      "destination": "/nl/witte-achtergrond/",
+      "permanent": true
+    },
+    {
+      "source": "/pl/biale-tlo-na-iphone/",
+      "destination": "/pl/biale-tlo/",
+      "permanent": true
+    },
+    {
+      "source": "/tr/iphone-icin-beyaz-arka-plan/",
+      "destination": "/tr/beyaz-duvar-kagidi/",
+      "permanent": true
+    },
+    {
+      "source": "/ja/iphone-you-shiro-haikei/",
+      "destination": "/ja/shiroi-kabegami/",
+      "permanent": true
+    },
+    {
+      "source": "/ko/iphone-yong-hayan-bae-gyeong/",
+      "destination": "/ko/hayan-bae-gyeong-hwamyeon/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/belyj-fon-dlya-iphone/",
+      "destination": "/ru/belye-oboi/",
+      "permanent": true
+    },
+    {
+      "source": "/ar/khalfiyya-bayda-li-iphone/",
+      "destination": "/ar/khalfiyyat-bayda/",
+      "permanent": true
+    },
+    {
+      "source": "/white-wallpaper-for-desktop/",
+      "destination": "/white-wallpaper/",
+      "permanent": true
+    },
+    {
+      "source": "/es/fondo-blanco-escritorio/",
+      "destination": "/es/fondo-blanco/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/fond-ecran-blanc-pc/",
+      "destination": "/fr/fond-ecran-blanc/",
+      "permanent": true
+    },
+    {
+      "source": "/de/weisses-hintergrundbild-desktop/",
+      "destination": "/de/weisses-hintergrundbild/",
+      "permanent": true
+    },
+    {
+      "source": "/pt/papel-de-parede-branco-pc/",
+      "destination": "/pt/papel-de-parede-branco/",
+      "permanent": true
+    },
+    {
+      "source": "/id/wallpaper-putih-desktop/",
+      "destination": "/id/wallpaper-putih/",
+      "permanent": true
+    },
+    {
+      "source": "/it/sfondo-bianco-pc/",
+      "destination": "/it/sfondo-bianco/",
+      "permanent": true
+    },
+    {
+      "source": "/nl/witte-achtergrond-pc/",
+      "destination": "/nl/witte-achtergrond/",
+      "permanent": true
+    },
+    {
+      "source": "/pl/biale-tlo-na-pulpit/",
+      "destination": "/pl/biale-tlo/",
+      "permanent": true
+    },
+    {
+      "source": "/tr/masaustu-icin-beyaz-duvar-kagidi/",
+      "destination": "/tr/beyaz-duvar-kagidi/",
+      "permanent": true
+    },
+    {
+      "source": "/ja/desukutoppu-you-shiroi-kabegami/",
+      "destination": "/ja/shiroi-kabegami/",
+      "permanent": true
+    },
+    {
+      "source": "/ko/deseuketeop-yong-hayan-bae-gyeong/",
+      "destination": "/ko/hayan-bae-gyeong-hwamyeon/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/belye-oboi-dlya-pk/",
+      "destination": "/ru/belye-oboi/",
+      "permanent": true
+    },
+    {
+      "source": "/ar/khalfiyya-bayda-li-al-maktab/",
+      "destination": "/ar/khalfiyyat-bayda/",
+      "permanent": true
+    },
+    {
+      "source": "/black-wallpaper-4k/",
+      "destination": "/black-wallpaper/",
+      "permanent": true
+    },
+    {
+      "source": "/es/fondo-negro-4k/",
+      "destination": "/es/fondo-negro/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/fond-ecran-noir-4k/",
+      "destination": "/fr/fond-ecran-noir/",
+      "permanent": true
+    },
+    {
+      "source": "/de/schwarzes-hintergrundbild-4k/",
+      "destination": "/de/schwarzes-hintergrundbild/",
+      "permanent": true
+    },
+    {
+      "source": "/pt/papel-de-parede-preto-4k/",
+      "destination": "/pt/papel-de-parede-preto/",
+      "permanent": true
+    },
+    {
+      "source": "/id/wallpaper-hitam-4k/",
+      "destination": "/id/wallpaper-hitam/",
+      "permanent": true
+    },
+    {
+      "source": "/it/sfondo-nero-4k/",
+      "destination": "/it/sfondo-nero/",
+      "permanent": true
+    },
+    {
+      "source": "/nl/zwarte-achtergrond-4k/",
+      "destination": "/nl/zwarte-achtergrond/",
+      "permanent": true
+    },
+    {
+      "source": "/pl/czarne-tlo-4k/",
+      "destination": "/pl/czarne-tlo/",
+      "permanent": true
+    },
+    {
+      "source": "/tr/siyah-duvar-kagidi-4k/",
+      "destination": "/tr/siyah-duvar-kagidi/",
+      "permanent": true
+    },
+    {
+      "source": "/ja/kuroi-kabegami-4k/",
+      "destination": "/ja/kuroi-kabegami/",
+      "permanent": true
+    },
+    {
+      "source": "/ko/geom-eun-bae-gyeong-hwamyeon-4k/",
+      "destination": "/ko/geom-eun-bae-gyeong-hwamyeon/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/chernye-oboi-4k/",
+      "destination": "/ru/chernye-oboi/",
+      "permanent": true
+    },
+    {
+      "source": "/ar/khalfiyyat-sawda-4k/",
+      "destination": "/ar/khalfiyyat-sawda/",
+      "permanent": true
+    },
+    {
+      "source": "/webcam-light/",
+      "destination": "/zoom-ring-light/",
+      "permanent": true
+    },
+    {
+      "source": "/es/luz-para-camara-web/",
+      "destination": "/es/luz-para-zoom/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/lumiere-webcam/",
+      "destination": "/fr/eclairage-zoom/",
+      "permanent": true
+    },
+    {
+      "source": "/de/webcam-licht/",
+      "destination": "/de/zoom-videobeleuchtung/",
+      "permanent": true
+    },
+    {
+      "source": "/pt/luz-para-webcam/",
+      "destination": "/pt/luz-para-zoom/",
+      "permanent": true
+    },
+    {
+      "source": "/id/lampu-webcam/",
+      "destination": "/id/lampu-video-zoom/",
+      "permanent": true
+    },
+    {
+      "source": "/it/illuminazione-webcam/",
+      "destination": "/it/luce-ring-light-zoom/",
+      "permanent": true
+    },
+    {
+      "source": "/nl/webcam-verlichting/",
+      "destination": "/nl/zoom-ringlamp-scherm/",
+      "permanent": true
+    },
+    {
+      "source": "/pl/oswietlenie-kamery-internetowej/",
+      "destination": "/pl/swiatlo-do-zoom-ring-light/",
+      "permanent": true
+    },
+    {
+      "source": "/tr/webcam-isigi/",
+      "destination": "/tr/zoom-halka-isik-ekran/",
+      "permanent": true
+    },
+    {
+      "source": "/ja/webcam-shoumei/",
+      "destination": "/ja/zoom-raito-gamen/",
+      "permanent": true
+    },
+    {
+      "source": "/ko/webcam-jomyeong/",
+      "destination": "/ko/zoom-jogmyeong-hwamyeon/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/svet-dlya-veb-kamery/",
+      "destination": "/ru/podsvetka-dlya-zoom/",
+      "permanent": true
+    },
+    {
+      "source": "/ar/daw-kamirat-al-web/",
+      "destination": "/ar/idaat-zoom-al-halaqiyya/",
+      "permanent": true
+    },
+    {
+      "source": "/black-screen-10-hours/",
+      "destination": "/screen-timer/",
+      "permanent": true
+    },
+    {
+      "source": "/es/pantalla-negra-10-horas/",
+      "destination": "/es/temporizador-pantalla/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/ecran-noir-10-heures/",
+      "destination": "/fr/minuteur-ecran/",
+      "permanent": true
+    },
+    {
+      "source": "/de/schwarzer-bildschirm-10-stunden/",
+      "destination": "/de/bildschirm-timer/",
+      "permanent": true
+    },
+    {
+      "source": "/pt/tela-preta-10-horas/",
+      "destination": "/pt/temporizador-tela/",
+      "permanent": true
+    },
+    {
+      "source": "/id/layar-hitam-10-jam/",
+      "destination": "/id/penghitung-waktu-layar/",
+      "permanent": true
+    },
+    {
+      "source": "/it/schermo-nero-10-ore/",
+      "destination": "/it/timer-schermo/",
+      "permanent": true
+    },
+    {
+      "source": "/nl/zwart-scherm-10-uur/",
+      "destination": "/nl/scherm-timer/",
+      "permanent": true
+    },
+    {
+      "source": "/pl/czarny-ekran-10-godzin/",
+      "destination": "/pl/timer-ekranu/",
+      "permanent": true
+    },
+    {
+      "source": "/tr/siyah-ekran-10-saat/",
+      "destination": "/tr/ekran-zamanlayici/",
+      "permanent": true
+    },
+    {
+      "source": "/ja/kuroi-gamen-10-jikan/",
+      "destination": "/ja/gamen-taima/",
+      "permanent": true
+    },
+    {
+      "source": "/ko/geom-eun-hwamyeon-10-sigan/",
+      "destination": "/ko/hwamyeon-taimeor/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/chernyj-ekran-10-chasov/",
+      "destination": "/ru/tajmer-na-ves-ekran/",
+      "permanent": true
+    },
+    {
+      "source": "/ar/shasha-sawda-10-saat/",
+      "destination": "/ar/muwaqqit-al-shasha-al-kamila/",
+      "permanent": true
+    },
+    {
+      "source": "/white-screen-1-hour/",
+      "destination": "/screen-timer/",
+      "permanent": true
+    },
+    {
+      "source": "/es/pantalla-blanca-1-hora/",
+      "destination": "/es/temporizador-pantalla/",
+      "permanent": true
+    },
+    {
+      "source": "/fr/ecran-blanc-1-heure/",
+      "destination": "/fr/minuteur-ecran/",
+      "permanent": true
+    },
+    {
+      "source": "/de/weisser-bildschirm-1-stunde/",
+      "destination": "/de/bildschirm-timer/",
+      "permanent": true
+    },
+    {
+      "source": "/pt/tela-branca-1-hora/",
+      "destination": "/pt/temporizador-tela/",
+      "permanent": true
+    },
+    {
+      "source": "/id/layar-putih-1-jam/",
+      "destination": "/id/penghitung-waktu-layar/",
+      "permanent": true
+    },
+    {
+      "source": "/it/schermo-bianco-1-ora/",
+      "destination": "/it/timer-schermo/",
+      "permanent": true
+    },
+    {
+      "source": "/nl/wit-scherm-1-uur/",
+      "destination": "/nl/scherm-timer/",
+      "permanent": true
+    },
+    {
+      "source": "/pl/bialy-ekran-1-godzina/",
+      "destination": "/pl/timer-ekranu/",
+      "permanent": true
+    },
+    {
+      "source": "/tr/beyaz-ekran-1-saat/",
+      "destination": "/tr/ekran-zamanlayici/",
+      "permanent": true
+    },
+    {
+      "source": "/ja/shiroi-gamen-1-jikan/",
+      "destination": "/ja/gamen-taima/",
+      "permanent": true
+    },
+    {
+      "source": "/ko/hayan-hwamyeon-1-sigan/",
+      "destination": "/ko/hwamyeon-taimeor/",
+      "permanent": true
+    },
+    {
+      "source": "/ru/belyj-ekran-1-chas/",
+      "destination": "/ru/tajmer-na-ves-ekran/",
+      "permanent": true
+    },
+    {
+      "source": "/ar/shasha-bayda-saa-wahida/",
+      "destination": "/ar/muwaqqit-al-shasha-al-kamila/",
+      "permanent": true
     }
   ],
   "headers": [

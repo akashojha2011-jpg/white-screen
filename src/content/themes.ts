@@ -425,7 +425,7 @@ function buildTheme(
           { q: "Does it slow down my computer?", a: "No, it uses pure CSS rendering with virtually 0% CPU and GPU load." },
           { q: "Can I use it on multiple monitors?", a: "Yes, open this page on any secondary display to create a matching ambient aesthetic." },
           { q: "Can I download a wallpaper of this theme?", a: "Yes, use the wallpaper generator below to export this theme in 4K or 8K." },
-          { q: "Is it free and without ads?", a: "Yes, completely free with no registration or advertisements." },
+          { q: "Is registration or software required?", a: "No, it runs 100% free directly in your web browser with no signup required." },
         ],
       },
       es: {
@@ -445,7 +445,7 @@ function buildTheme(
           { q: "¿Ralentiza el ordenador?", a: "No, el consumo de procesador y batería es prácticamente nulo." },
           { q: "¿Funciona en varios monitores?", a: "Sí, puedes abrirlo en pantallas secundarias para una atmósfera envolvente." },
           { q: "¿Puedo descargarlo como fondo de pantalla?", a: "Sí, descárgalo en 4K u 8K desde la sección inferior." },
-          { q: "¿Es gratuito?", a: "Completamente gratuito y libre de anuncios." },
+          { q: "¿Es gratuito?", a: "Completamente gratuito y sin necesidad de registro." },
         ],
       },
       fr: {
@@ -465,7 +465,7 @@ function buildTheme(
           { q: "Consomme-t-il beaucoup d'énergie ?", a: "Non, le rendu CSS vectoriel utilise moins de 1% des ressources de votre appareil." },
           { q: "Est-il adapté au multi-écran ?", a: "Oui, parfait pour habiller un deuxième écran au bureau." },
           { q: "Puis-je le télécharger en image ?", a: "Oui, exportez-le en 4K ou 8K dans l'outil de téléchargement ci-dessous." },
-          { q: "Est-ce gratuit ?", a: "Totalement gratuit et sans publicité." },
+          { q: "Est-ce gratuit ?", a: "Totalement gratuit et accessible sans inscription." },
         ],
       },
       de: {
@@ -505,7 +505,7 @@ function buildTheme(
           { q: "Consome muita bateria?", a: "Não, o consumo de bateria e processamento é praticamente zero." },
           { q: "Funciona em vários monitores?", a: "Sim, perfeito para colocar na tela secundária do seu setup." },
           { q: "Posso baixar como papel de parede?", a: "Sim, exporte em 4K ou 8K na seção de downloads logo abaixo." },
-          { q: "É gratuito?", a: "Sim, completamente gratuito e sem anúncios." },
+          { q: "É gratuito?", a: "Sim, completamente gratuito e sem necessidade de cadastro." },
         ],
       },
       id: {
@@ -525,7 +525,7 @@ function buildTheme(
           { q: "Apakah membebani laptop?", a: "Tidak, pemakaian prosesor dan baterai sangat hemat mendekati 0%." },
           { q: "Bisa untuk monitor ganda?", a: "Bisa, sangat cocok ditaruh di monitor kedua agar meja kerja terlihat keren." },
           { q: "Bisakah diunduh sebagai wallpaper?", a: "Bisa, unduh dalam format 4K atau 8K pada bagian download di bawah." },
-          { q: "Apakah alat ini gratis?", a: "Sepenuhnya gratis tanpa biaya dan tanpa iklan." },
+          { q: "Apakah alat ini gratis?", a: "Sepenuhnya gratis tanpa biaya dan tanpa pendaftaran." },
         ],
       },
       it: {
@@ -545,7 +545,7 @@ function buildTheme(
           { q: "Rallenta il computer?", a: "No, il rendering CSS consuma virtualmente zero risorse di CPU e scheda video." },
           { q: "Posso usarlo su più monitor?", a: "Sì, aprilo su uno schermo secondario per un'atmosfera uniforme e confortevole." },
           { q: "Posso scaricarlo come sfondo?", a: "Certamente, usa il generatore sottostante per esportarlo in 4K o 8K." },
-          { q: "È gratuito e senza pubblicità?", a: "Completamente gratuito e privo di annunci pubblicitari." },
+          { q: "È gratuito e senza registrazione?", a: "Completamente gratuito senza account o software da installare." },
         ],
       },
       nl: {
@@ -565,7 +565,7 @@ function buildTheme(
           { q: "Vertraagt dit mijn computer?", a: "Nee, de zuivere CSS-rendering vraagt nauwelijks rekenkracht van processor of videokaart." },
           { q: "Kan ik dit op meerdere schermen gebruiken?", a: "Ja, open het op een tweede monitor voor een harmonieuze werkplek." },
           { q: "Kan ik dit downloaden als achtergrond?", a: "Zeker, gebruik de generator hieronder om het thema in 4K of 8K te exporteren." },
-          { q: "Is het gratis?", a: "Volledig gratis en zonder storende advertenties." },
+          { q: "Is het gratis?", a: "Volledig gratis en direct in de browser te gebruiken zonder account." },
         ],
       },
       pl: {
@@ -585,7 +585,7 @@ function buildTheme(
           { q: "Czy obciąża komputer?", a: "Nie, lekki kod CSS zużywa znikome zasoby procesora i karty graficznej." },
           { q: "Czy mogę używać go na drugim monitorze?", a: "Tak, doskonale sprawdza się jako stałe źródło miękkiego światła na dodatkowym ekranie." },
           { q: "Czy można pobrać to tło jako tapetę?", a: "Tak, skorzystaj z narzędzia poniżej, aby wyeksportować grafikę w jakości 4K lub 8K." },
-          { q: "Czy narzędzie jest bezpłatne?", a: "Całkowicie bezpłatne i wolne od nachalnych reklam." },
+          { q: "Czy narzędzie jest bezpłatne?", a: "Całkowicie bezpłatne i dostępne bez rejestracji." },
         ],
       },
       tr: {
@@ -605,7 +605,7 @@ function buildTheme(
           { q: "Bilgisayarı yavaşlatır mı?", a: "Hayır, saf CSS tarayıcı tarafından donanım hızlandırmalı olarak sıfır yük ile işlenir." },
           { q: "Birden fazla monitörde kullanabilir miyim?", a: "Evet, ikinci bir ekranda açarak odanızda dengeli ve hoş bir ışık sağlayabilirsiniz." },
           { q: "Duvar kağıdı olarak indirebilir miyim?", a: "Elbette, aşağıdaki paneli kullanarak 4K veya 8K formatında kaydedebilirsiniz." },
-          { q: "Tamamen ücretsiz mi?", a: "Evet, %100 ücretsizdir ve reklam içermez." },
+          { q: "Tamamen ücretsiz mi?", a: "Evet, %100 ücretsizdir ve kayıt gerektirmez." },
         ],
       },
       ja: {
@@ -625,7 +625,7 @@ function buildTheme(
           { q: "パソコンの動作が重くなりませんか？", a: "いいえ。軽量なCSS処理のため、CPUやGPUにほとんど負荷をかけません。" },
           { q: "マルチモニターで使えますか？", a: "はい。サブディスプレイで表示しておくことで、作業空間に統一感のある快適な明かりをプラスできます。" },
           { q: "壁紙としてダウンロードできますか？", a: "はい。ページ下部のダウンロード機能から4Kや8Kの画像として保存可能です。" },
-          { q: "料金はかかりますか？", a: "完全無料でお使いいただけます。広告の邪魔もありません。" },
+          { q: "料金はかかりますか？", a: "完全無料かつ登録不要でお使いいただけます。" },
         ],
       },
       ko: {
@@ -645,7 +645,7 @@ function buildTheme(
           { q: "컴퓨터 속도가 느려지지 않나요?", a: "전혀 그렇지 않습니다. 가벼운 CSS 속성만 사용하여 시스템 리소스를 거의 차지하지 않습니다." },
           { q: "보조 모니터에서 사용할 수 있나요?", a: "네! 서브 모니터에 전체화면으로 띄워두면 방 안의 조도 균형을 맞추는 데 훌륭합니다." },
           { q: "배경화면으로 저장할 수 있나요?", a: "네, 하단의 다운로드 영역에서 4K, 8K 무손실 이미지로 바로 다운로드할 수 있습니다." },
-          { q: "무료로 이용할 수 있나요?", a: "완전 무료이며 성가신 광고나 회원가입 요구가 없습니다." },
+          { q: "무료로 이용할 수 있나요?", a: "완전 무료이며 회원가입이나 설치 없이 이용할 수 있습니다." },
         ],
       },
       ru: {
@@ -665,7 +665,7 @@ function buildTheme(
           { q: "Замедляет ли эта страница работу компьютера?", a: "Нет, чистый CSS-градиент практически не нагружает процессор и видеокарту." },
           { q: "Можно ли использовать на втором мониторе?", a: "Да! Развернув тему во весь экран на дополнительном дисплее, вы получите стильный рассеянный свет." },
           { q: "Можно ли скачать эту тему как обои?", a: "Да, на панели внизу можно мгновенно сгенерировать файл высокого разрешения вплоть до 8K без сжатия." },
-          { q: "Инструмент действительно бесплатен?", a: "Да, сервис полностью бесплатен, не содержит рекламы и не требует регистрации." },
+          { q: "Инструмент действительно бесплатен?", a: "Да, сервис полностью бесплатен и работает прямо в браузере без регистрации." },
         ],
       },
       ar: {

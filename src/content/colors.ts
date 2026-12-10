@@ -1,4 +1,5 @@
 import type { LanguageCode } from '../i18n/config';
+import { COLOR_ENGINEERING_EN } from './colorEngineering';
 
 export interface ColorFAQ {
   q: string;
@@ -622,7 +623,7 @@ function buildColorCopy(
         title: `${enName} Screen – Fullscreen ${enName} Background & Display Tool`,
         metaDescription: `Instant fullscreen ${enName.toLowerCase()} screen online tool. Ideal for ${primaryUseEn}, display testing, ambient lighting, and high-res wallpaper downloads.`,
         h1: `${enName} Screen (Fullscreen Display Tool)`,
-        intro: `Display a clean, pure ${enName.toLowerCase()} screen (${hex}) at full brightness across your entire monitor, tablet, or smartphone. Whether you need ${enName.toLowerCase()} illumination for ${primaryUseEn}, technical pixel calibration, or a distraction-free digital backdrop, our browser tool provides instantaneous, ad-free full-screen output without software installation.`,
+        intro: `Display a clean, pure ${enName.toLowerCase()} screen (${hex}) at full brightness across your entire monitor, tablet, or smartphone. Whether you need ${enName.toLowerCase()} illumination for ${primaryUseEn}, technical pixel calibration, or a distraction-free digital backdrop, our browser tool provides instantaneous full-screen output without software installation.`,
         useCasesTitle: `Practical Applications for a ${enName} Screen`,
         useCases: [
           {
@@ -1618,5 +1619,18 @@ export const ALL_COLORS: ColorDefinition[] = [
 ];
 
 export function getColorById(id: string): ColorDefinition | undefined {
-  return ALL_COLORS.find(c => c.id === id);
+  const item = ALL_COLORS.find(c => c.id === id);
+  if (!item) return undefined;
+  const customEnDeepDive = COLOR_ENGINEERING_EN[id];
+  if (!customEnDeepDive) return item;
+  return {
+    ...item,
+    content: {
+      ...item.content,
+      en: {
+        ...item.content.en,
+        deepDiveHeadings: customEnDeepDive,
+      },
+    },
+  };
 }

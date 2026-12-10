@@ -108,12 +108,12 @@ export const LEGAL_JA: Record<string, LocalizedLegalContent> = {
   },
   'cookie-policy': {
     title: "Cookieポリシー - TheWhiteScreen.org",
-    metaDescription: "TheWhiteScreen.orgのCookieおよびローカルストレージに関する方針：最小限、機能維持のみ、追跡広告なし。",
+    metaDescription: "TheWhiteScreen.orgのCookieおよびローカルストレージに関する方針：機能設定の保持とGoogle AdSenseについて。",
     h1: "Cookieポリシー",
     lastUpdated: "2026-10-23",
     paragraphs: [
       "本Cookieポリシーでは、TheWhiteScreen.orgにおけるCookieおよびブラウザローカルストレージの使用方法について説明します。",
-      "ユーザーを追跡する広告Cookieを排除し、透明性とプライバシーに配慮した設計を徹底しています。"
+      "機能維持に必要なローカルストレージおよび第三者配信の広告Cookieについて透明性をもってご案内します。"
     ],
     sections: [
       {

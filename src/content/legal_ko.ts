@@ -70,11 +70,11 @@ export const LEGAL_KO: Record<string, LocalizedLegalContent> = {
       },
       {
         heading: "2. 쿠키 및 로컬 저장소",
-        content: "사이트는 사용자가 선택한 색상 및 환경설정을 브라우저 세션 중에 기억하기 위해 오직 로컬 저장소(localStorage)만을 활용하며, 광고 추적 쿠키는 사용하지 않습니다."
+        content: "사이트는 테마나 밝기 설정을 기억하기 위해 브라우저 로컬 저장소(localStorage)를 활용하며, 서비스 운영을 위해 아래에 안내된 Google AdSense 광고 쿠키가 사용될 수 있습니다."
       },
       {
-        heading: "3. 제3자 정보 제공",
-        content: "당사는 사용자의 어떠한 데이터도 마케팅이나 광고를 목적으로 제3자에게 판매하거나 제공하지 않습니다."
+        heading: "3. 제3자 서비스 및 보안",
+        content: "당사는 사용자의 개인 식별 정보를 제3자에게 판매하지 않으며, 콘텐츠 전송 네트워크(Cloudflare/Vercel)와 Google AdSense만 운영에 활용합니다."
       }
     ]
   },
@@ -108,12 +108,12 @@ export const LEGAL_KO: Record<string, LocalizedLegalContent> = {
   },
   'cookie-policy': {
     title: "쿠키 정책 - TheWhiteScreen.org",
-    metaDescription: "TheWhiteScreen.org 쿠키 및 로컬 저장소 정책: 최소한의 기능 유지, 추적 광고 배제.",
+    metaDescription: "TheWhiteScreen.org 쿠키 및 로컬 저장소 정책: 기능 설정 저장 및 Google 애드센스 쿠키 안내.",
     h1: "쿠키 정책",
     lastUpdated: "2026-10-23",
     paragraphs: [
       "본 쿠키 정책은 TheWhiteScreen.org에서 브라우저 쿠키 및 로컬 저장소 기술을 어떻게 활용하는지 설명합니다.",
-      "침해적인 광고 추적을 배제하고 투명하고 안전한 웹 환경을 제공합니다."
+      "필수 기능 저장소 및 제3자 광고 쿠키 사용 내역을 투명하게 안내해 드립니다."
     ],
     sections: [
       {
